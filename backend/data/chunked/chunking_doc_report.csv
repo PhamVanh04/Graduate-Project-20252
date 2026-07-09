@@ -1,0 +1,11 @@
+﻿collection,doc_id,text_chars,num_chunks_before_postprocess,has_table_records,num_table_records,num_chunks_after_postprocess
+legal,06_2023_tt_nhnn,21196,13,False,0,13
+legal,39_2016_tt_nhnn,38224,36,False,0,36
+legal,29_2023_qh15,138299,98,False,0,97
+legal,32_2024_qh15_part_1,180777,136,False,0,134
+legal,32_2024_qh15_part_2,114035,82,False,0,82
+fee_rate,pgbank_bieu_lai_suat_lai_suat_cho_vay_00ae0384_972e_454a_9818_f583e2ef0cfb,1475,8,True,7,8
+fee_rate,bidv_bieu_phi_phi_quan_ly_tai_khoan_01_dv_quan_ly_tai_khoan_ap_dung_tu_10_05_2025,7788,37,True,33,37
+fee_rate,vietcombank_huong_dan_ho_so_vay_vay_mua_nha_vay_mua_bat_dong_san_vcb,2013,1,False,0,1
+product,baoviet_bank_vay_cam_co_so_du_tien_gui_tiet_kiem_dieu_khoan_dieu_kien_giao_dich_chung_vay_cam_co_so_du_tien_gui_tiet_kiem_ez_saving_thuc_hien_tren_ung_dung_baoviet_smart,17324,9,False,0,9
+product,lotte_finance_vay_mua_nha_vay_mua_bat_dong_san_dieu_kien_giao_dich,71818,46,False,0,45

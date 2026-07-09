@@ -1,0 +1,920 @@
+﻿id,source_family,category,answer_type,difficulty,expected_collection,question,expected_answer,prediction,route,latency_seconds,num_sources,first_relevant_rank,reciprocal_rank,retrieval_recall,top1_accuracy,collection_recall,collection_top1_accuracy,source_family_recall,source_family_top1_accuracy,exact_match,token_f1,rouge_l_f1,keyword_recall,answer_accuracy,source_id_hit,must_have_keywords,missing_keywords,error
+bench_sel_001,PGBank,base_rate,numeric_rule,easy,fee_rate,"Mức lãi suất cơ sở áp dụng cho khách hàng là CBNV PGBank vay mua ô tô Hyundai, Nissan, Skoda từ ngày 14/08/2025 là bao nhiêu?","Mức lãi suất cơ sở áp dụng cho khách hàng là CBNV PGBank là 8,0%/năm.","Chào anh/chị,
+
+Mức lãi suất cơ sở áp dụng cho khách hàng là CBNV PGBank vay mua ô tô Hyundai, Nissan, Skoda từ ngày 14/08/2025 là 8,0%/năm.
+
+Thông tin liên quan:
+- Đối với khách hàng không phải CBNV PGBank, lãi suất cơ sở áp dụng là 8,5%/năm.
+
+Nguồn tham khảo:
+
+* Tài liệu PGBank, mục lãi suất cho vay mua ô tô Hyundai, Nissan, Skoda: Đối tượng khách hàng CBNV PGBank, lãi suất cơ sở 8,0%/năm.
+* Tài liệu PGBank, mục lãi suất cho vay mua ô tô Hyundai, Nissan, Skoda: Đối tượng khách hàng không phải CBNV PGBank, lãi suất cơ sở 8,5%/năm.",banking_knowledge_search,32.37149900000077,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.26153846153846155,0.26153846153846155,1.0,1.0,nan,"8,0%/năm|CBNV PGBank",,
+bench_sel_002,PGBank,base_rate,numeric_rule,easy,fee_rate,Mức lãi suất cơ sở cho khoản vay ngắn hạn có thời hạn từ 06 tháng đến dưới 09 tháng tại PGBank là bao nhiêu?,"Đối với khoản vay ngắn hạn có thời hạn từ 06 tháng đến dưới 09 tháng, mức lãi suất cơ sở áp dụng là 7,0%/năm.","Chào anh/chị,
+
+Mức lãi suất cơ sở cho khoản vay ngắn hạn có thời hạn từ 06 tháng đến dưới 09 tháng tại PGBank là 7,0%/năm.
+
+Thông tin liên quan:
+- Đối với khoản vay ngắn hạn có thời hạn từ 06 tháng đến dưới 09 tháng, lãi suất cơ sở áp dụng là 7,0%/năm.
+
+Lưu ý:
+- Đảm bảo lựa chọn đúng thời hạn khoản vay để áp dụng lãi suất cơ sở phù hợp.
+
+Nguồn tham khảo:
+
+* [Bảng phí / lãi suất, PGBank, điều kiện áp dụng: Kỳ hạn: Khoản vay Ngắn hạn; Thời hạn khoản vay: 06 tháng ≤ T < 09 tháng]: Lãi suất cơ sở áp dụng là 7,0%/năm.",banking_knowledge_search,31.11325939989183,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.3776223776223776,0.36363636363636365,1.0,1.0,nan,"7,0%/năm|06 tháng|09 tháng",,
+bench_sel_003,PGBank,interest_formula,formula,easy,fee_rate,Công thức xác định lãi suất cho vay tại PGBank theo biểu lãi suất cơ sở là gì?,Lãi suất cho vay được xác định theo công thức: Lãi suất cho vay = Lãi suất cơ sở + Biên độ.,"Chào anh/chị,
+
+Công thức xác định lãi suất cho vay tại PGBank theo biểu lãi suất cơ sở là: Lãi suất cho vay = Lãi suất cơ sở + Biên độ.
+
+Thông tin liên quan:
+- Lãi suất cơ sở áp dụng cho CBNV PGBank là 8,0%/năm.
+- Lãi suất cơ sở áp dụng cho khách hàng không phải CBNV PGBank là 8,5%/năm.
+- Đối với khoản vay ngắn hạn, lãi suất cơ sở áp dụng cho thời hạn dưới 06 tháng là 7,0%/năm và từ 09 tháng trở lên là 7,3%/năm.
+- Đối với khoản vay trung hạn, lãi suất cơ sở áp dụng là 7,8%/năm.
+- Đối với khoản vay dài hạn, lãi suất cơ sở áp dụng là 8,0%/năm.
+
+Nguồn tham khảo:
+
+* Tài liệu PGBank, mục lãi suất cho vay: [loại tài liệu=fee_rate; mã tài liệu=pgbank_bieu_lai_suat_lai_suat_cho_vay_00ae0384_972e_454a_9818_f583e2ef0cfb; tiêu đề=Bảng phí / lãi suất].",banking_knowledge_search,45.10487280006055,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.21965317919075145,0.17341040462427745,1.0,1.0,nan,Lãi suất cơ sở|Biên độ,,
+bench_sel_004,PGBank,base_rate,numeric_rule,easy,fee_rate,"Đối với khoản vay mua ô tô Hyundai, Nissan, Skoda tại PGBank, mức lãi suất cơ sở áp dụng cho khách hàng không phải CBNV PGBank là bao nhiêu?","Mức lãi suất cơ sở áp dụng cho khách hàng không phải CBNV PGBank là 8,5%/năm.","Chào anh/chị,
+
+Mức lãi suất cơ sở áp dụng cho khách hàng không phải CBNV PGBank vay mua ô tô Hyundai, Nissan, Skoda là 8,5%/năm.
+
+Thông tin liên quan:
+- Đối với CBNV PGBank, lãi suất cơ sở áp dụng là 8,0%/năm.
+
+Nguồn tham khảo:
+
+* Biểu phí / lãi suất cho vay PGBank, mục lãi suất cơ sở cho khách hàng không phải CBNV PGBank vay mua ô tô Hyundai, Nissan, Skoda: 8,5%/năm.
+* Biểu phí / lãi suất cho vay PGBank, mục lãi suất cơ sở cho CBNV PGBank vay mua ô tô Hyundai, Nissan, Skoda: 8,0%/năm.",banking_knowledge_search,30.721658199909143,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.2975206611570248,0.2975206611570248,1.0,1.0,nan,"8,5%/năm|không phải CBNV PGBank",,
+bench_sel_005,PGBank,base_rate,numeric_value,easy,fee_rate,Mức lãi suất cơ sở áp dụng cho khách hàng không phải CBNV PGBank vay mua ô tô Hyundai từ ngày 14/08/2025 là bao nhiêu?,"Mức lãi suất cơ sở áp dụng là 8,5%/năm.","Chào anh/chị,
+
+Mức lãi suất cơ sở áp dụng cho khách hàng không phải CBNV PGBank vay mua ô tô Hyundai từ ngày 14/08/2025 là 8,5%/năm.
+
+Thông tin liên quan:
+- Đối với CBNV PGBank, lãi suất cơ sở áp dụng là 8,0%/năm.
+- Các mức lãi suất cơ sở khác áp dụng cho các khoản vay khác không liên quan đến câu hỏi.
+
+Lưu ý:
+Không nhầm lẫn mức lãi suất cơ sở cho khách hàng không phải CBNV PGBank với mức lãi suất cơ sở cho CBNV PGBank.
+
+Nguồn tham khảo:
+
+* Tài liệu PGBank, mục lãi suất cơ sở cho vay mua ô tô Hyundai: Đối tượng khách hàng không phải CBNV PGBank, lãi suất cơ sở 8,5%/năm.",banking_knowledge_search,32.365471399971284,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.15942028985507245,0.15942028985507245,1.0,1.0,nan,"8,5%/năm|Hyundai|không phải CBNV",,
+bench_sel_006,PGBank,base_rate,numeric_value,easy,fee_rate,Mức lãi suất cơ sở cho khoản vay ngắn hạn dưới 06 tháng tại PGBank áp dụng từ ngày 28/05/2025 là bao nhiêu?,"Mức lãi suất cơ sở áp dụng là 7,0%/năm.","Chào anh/chị,
+
+Mức lãi suất cơ sở cho khoản vay ngắn hạn dưới 06 tháng tại PGBank áp dụng từ ngày 28/05/2025 là 7,0%/năm.
+
+Thông tin liên quan:
+- Đối với khoản vay ngắn hạn từ 06 tháng đến dưới 09 tháng, lãi suất cơ sở cũng là 7,0%/năm.
+- Đối với khoản vay ngắn hạn từ 09 tháng trở lên, lãi suất cơ sở là 7,3%/năm.
+
+Nguồn tham khảo:
+
+* ""Bảng phí / lãi suất, PGBank, điều kiện vay ngắn hạn dưới 06 tháng"": Lãi suất cơ sở áp dụng là 7,0%/năm.
+* ""Bảng phí / lãi suất, PGBank, điều kiện vay ngắn hạn từ 06 tháng đến dưới 09 tháng"": Lãi suất cơ sở áp dụng là 7,0%/năm.
+* ""Bảng phí / lãi suất, PGBank, điều kiện vay ngắn hạn từ 09 tháng trở lên"": Lãi suất cơ sở áp dụng là 7,3%/năm.",banking_knowledge_search,40.52276249998249,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.13496932515337423,0.13496932515337423,1.0,1.0,nan,"7,0%/năm",,
+bench_sel_007,PGBank,base_rate,numeric_rule,easy,fee_rate,Mức lãi suất cơ sở cho khoản vay ngắn hạn có thời hạn từ 09 tháng trở lên tại PGBank là bao nhiêu?,"Đối với khoản vay ngắn hạn có thời hạn từ 09 tháng trở lên, mức lãi suất cơ sở áp dụng là 7,3%/năm.","Chào anh/chị,
+
+Mức lãi suất cơ sở cho khoản vay ngắn hạn có thời hạn từ 09 tháng trở lên tại PGBank là 7,3%/năm.
+
+Thông tin liên quan:
+- Đối với khoản vay ngắn hạn có thời hạn từ 06 tháng đến dưới 09 tháng, lãi suất cơ sở là 7,0%/năm.
+- Đối với khoản vay ngắn hạn có thời hạn dưới 06 tháng, lãi suất cơ sở cũng là 7,0%/năm.
+
+Lưu ý:
+- Cần phân biệt giữa các thời hạn khoản vay để áp dụng lãi suất cơ sở phù hợp.
+
+Nguồn tham khảo:
+
+* ""Bảng phí / lãi suất, PGBank, điều kiện vay Ngắn hạn, thời hạn khoản vay T≥ 09 tháng"": Mức lãi suất cơ sở áp dụng là 7,3%/năm.
+* ""Bảng phí / lãi suất, PGBank, điều kiện vay Ngắn hạn, thời hạn khoản vay 06 tháng ≤ T < 09 tháng"": Mức lãi suất cơ sở áp dụng là 7,0%/năm.
+* ""Bảng phí / lãi suất, PGBank, điều kiện vay Ngắn hạn, thời hạn khoản vay T< 06 tháng"": Mức lãi suất cơ sở áp dụng là 7,0%/năm.",banking_knowledge_search,46.184620600077324,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.2380952380952381,0.21904761904761907,1.0,1.0,nan,"7,3%/năm|09 tháng",,
+bench_sel_008,PGBank,interest_formula,formula,hard,fee_rate,Công thức tính số tiền lãi đối với khoản vay cá nhân và doanh nghiệp siêu nhỏ tại PGBank là gì?,Số tiền lãi = (Số dư thực tế × Số ngày duy trì Số dư thực tế × Lãi suất cho vay) / 365.,"Chào anh/chị,
+
+Số tiền lãi = [∑(Số dư thực tế x Số ngày duy trì Số dư thực tế x Lãi suất cho vay)] : 365. Trong đó:
+
+(i) Số dư thực tế: Là số dư cuối ngày tính lãi của số dư nợ gốc trong hạn,
+(ii) Số ngày duy trì Số dư thực tế: Là số ngày mà Số dư thực tế cuối mỗi ngày không thay đổi,
+(iii) Lãi suất cho vay: Được tính theo tỷ lệ%/năm (lãi suất năm); một năm là 365 (ba trăm sáu mươi lăm) ngày.
+
+Thông tin liên quan:
+- Công thức này áp dụng cho cả khách hàng cá nhân và doanh nghiệp siêu nhỏ (MSME).
+
+Nguồn tham khảo:
+
+* Tài liệu PGBank, mục công thức tính lãi suất: ""Số tiền lãi = [∑(Số dư thực tế x Số ngày duy trì Số dư thực tế x Lãi suất cho vay)] : 365"".",banking_knowledge_search,36.257135699968785,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.2380952380952381,0.2380952380952381,1.0,1.0,nan,dư thực tế|ngày duy trì|Lãi suất cho vay|365,,
+bench_sel_009,BAOVIET Bank,collateral_restriction,yes_no_rule,medium,product,Khách hàng vay cầm cố tiền gửi EZ-Saving trên BAOVIET Smart có được rút gốc từ tài sản cầm cố không?,"Không. Trong thời hạn cầm cố, khách hàng không được chuyển nhượng, tặng cho, đổi, rút gốc, lãi từ tài sản cầm cố hoặc sử dụng tài sản cầm cố cho mục đích khác khi chưa có sự đồng ý bằng văn bản của ngân hàng.","Chào anh/chị,
+
+Khách hàng không được rút gốc từ tài sản cầm cố khi vay cầm cố tiền gửi EZ-Saving trên BAOVIET Smart.
+
+Thông tin liên quan:
+Không có thông tin liên quan khác.
+
+Lưu ý:
+Khách hàng chỉ được rút gốc từ tài sản cầm cố trong trường hợp đặc biệt theo sự đồng ý bằng văn bản của Ngân hàng.
+
+Nguồn tham khảo:
+* Điều 2, Cam kết và xác nhận của Khách hàng, khoản d: [Nội dung tài liệu].",banking_knowledge_search,23.63613700005226,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.4806201550387596,0.37209302325581395,1.0,1.0,nan,không được|rút gốc|tài sản cầm cố,,
+bench_sel_010,BAOVIET Bank,prepayment,numeric_value,easy,product,Số tiền trả nợ trước hạn tối thiểu đối với khoản vay EZ-Saving tại BAOVIET Bank là bao nhiêu?,Số tiền trả nợ trước hạn tối thiểu là 500.000 VNĐ.,"Chào anh/chị,
+
+Số tiền trả nợ trước hạn tối thiểu đối với khoản vay EZ-Saving tại BAOVIET Bank là 500.000VNĐ (Năm trăm nghìn đồng).
+
+Thông tin liên quan:
+Không có.
+
+Lưu ý:
+Không có.
+
+Nguồn tham khảo:
+
+* [Bảng điều kiện giao dịch chung khoản vay EZ-Saving BAOVIET Bank]: Số tiền trả nợ tối thiểu.",banking_knowledge_search,21.83521029993426,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.28571428571428575,0.28571428571428575,1.0,1.0,nan,500.000|VNĐ|trả nợ trước hạn,,
+bench_sel_011,BAOVIET Bank,collateral_scope,yes_no_rule,medium,product,Một tài khoản tiết kiệm EZ-Saving có thể bảo đảm đồng thời cho khoản vay trên BAOVIET Smart và khoản vay tại điểm giao dịch không?,"Không. Một tài khoản tiền gửi tiết kiệm EZ-Saving chỉ được bảo đảm cho khoản vay trên BAOVIET Smart, không thực hiện đồng thời với giao dịch vay cầm cố tại điểm giao dịch.","Chào anh/chị,
+
+Một tài khoản tiết kiệm EZ-Saving không thể bảo đảm đồng thời cho khoản vay trên BAOVIET Smart và khoản vay tại điểm giao dịch.
+
+Thông tin liên quan:
+Không có.
+
+Lưu ý:
+Không có.
+
+Nguồn tham khảo:
+
+* Điều 3, Tài liệu BAOVIET Bank, điều kiện vay EZ-Saving: quy định tại mọi thời điểm, một tài khoản tiền gửi tiết kiệm Ez-Saving của Khách hàng chỉ được bảo đảm cho các khoản vay của Khách hàng trên ứng dụng BAOVIET Smart, không thực hiện đồng thời đối với giao dịch vay cầm cố tại Điểm giao dịch của Ngân hàng và không bảo đảm đồng thời cho bất kỳ nghĩa vụ nào khác của Khách hàng tại Ngân hàng và/hoặc các Tổ chức tín dụng khác.",banking_knowledge_search,31.944358400069177,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.4166666666666667,0.4166666666666667,1.0,1.0,nan,không,,
+bench_sel_012,BAOVIET Bank,document_supplement,numeric_rule,easy,product,Khách hàng vay EZ-Saving tại BAOVIET Bank phải bổ sung hồ sơ chứng minh mục đích sử dụng vốn trong thời gian bao lâu?,"Khách hàng phải cung cấp đầy đủ hồ sơ, chứng từ chứng minh mục đích sử dụng vốn trong thời hạn tối đa 10 ngày kể từ ngày ngân hàng thông báo.","Chào anh/chị,
+
+Khách hàng vay EZ-Saving tại BAOVIET Bank phải bổ sung hồ sơ chứng minh mục đích sử dụng vốn trong thời hạn tối đa 10 (mười) ngày kể từ ngày Ngân hàng thông báo.
+
+Thông tin liên quan:
+Không có.
+
+Lưu ý:
+Không có.
+
+Nguồn tham khảo:
+
+* [Điều kiện giao dịch chung BAOVIET Bank, khoản bổ sung chứng từ mục đích sử dụng vốn]: Khách hàng cam kết cung cấp đầy đủ hồ sơ, chứng từ chứng minh mục đích sử dụng vốn trong thời hạn tối đa 10 (mười) ngày kể từ ngày Ngân hàng thông báo.",banking_knowledge_search,28.360476999892853,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.47761194029850745,0.47761194029850745,1.0,1.0,nan,10|ngày|chứng minh mục đích sử dụng vốn,,
+bench_sel_013,BAOVIET Bank,collateral_processing,numeric_rule,hard,product,"Vào ngày đến hạn khoản vay tại BAOVIET Bank, nếu khách hàng không trả nợ đầy đủ thì ngân hàng có quyền xử lý tài sản bảo đảm từ thời điểm nào?","Ngân hàng có quyền xử lý tài sản bảo đảm từ 16h00 đối với ngày giao dịch thứ 2 đến thứ 6, hoặc 10h00 đối với ngày giao dịch thứ 7 của ngày đến hạn khoản vay.","Chào anh/chị,
+
+Ngân hàng có quyền xử lý tài sản bảo đảm từ thời điểm Khách hàng không trả nợ đầy đủ kể từ ngày Ngân hàng thông báo và/hoặc thời hạn khác theo thông báo cụ thể của Ngân hàng.
+
+Thông tin liên quan:
+- Khách hàng phải thực hiện hoàn trả toàn bộ dư nợ gốc, lãi và các khoản phí phát sinh (nếu có) cho Ngân hàng trong vòng 10 (mười) ngày kể từ ngày Ngân hàng thông báo.
+
+Nguồn tham khảo:
+
+* [Điều kiện giao dịch chung và Hợp đồng vay cầm cố tại BAOVIET Bank]: [quy định về thời gian và quyền xử lý tài sản bảo đảm của Ngân hàng].
+* [Điều 21, Thông tư 39/2016/TT-NHNN]: [quy định về quyền thu hồi nợ trước hạn và xử lý nợ của tổ chức tín dụng].",banking_knowledge_search,35.189820599975064,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.23463687150837986,0.2011173184357542,0.3333333333333333,0.0,nan,16h00|10h00|xử lý tài sản bảo đảm,16h00|10h00,
+bench_sel_014,LOTTE Finance,overdue_interest,numeric_rule,easy,product,Lãi suất áp dụng đối với dư nợ gốc bị quá hạn tại LOTTE Finance được quy định như thế nào?,Lãi suất áp dụng đối với dư nợ gốc bị quá hạn bằng 150% lãi suất cho vay trong hạn theo năm tại thời điểm chuyển nợ quá hạn.,"Chào anh/chị,
+
+Lãi suất áp dụng đối với dư nợ gốc bị quá hạn tại LOTTE Finance là 150% lãi suất cho vay trong hạn theo năm tại thời điểm chuyển nợ quá hạn.
+
+Thông tin liên quan:
+- Theo Điều 13 của Thông tư 39/2016/TT-NHNN, lãi suất áp dụng đối với dư nợ gốc bị quá hạn không vượt quá 150% lãi suất cho vay trong hạn tại thời điểm chuyển nợ quá hạn.
+
+Lưu ý:
+- Đây là lãi suất áp dụng cho dư nợ gốc bị quá hạn, không phải lãi suất cho vay trong hạn hay lãi suất chậm trả lãi.
+
+Nguồn tham khảo:
+
+* Điều 8, LOTTE Finance vay mua nhà/vay mua bất động sản điều kiện giao dịch: quy định lãi suất áp dụng đối với dư nợ gốc bị quá hạn.
+* Điều 13, Thông tư 39/2016/TT-NHNN: quy định lãi suất cho vay khi khoản nợ vay bị chuyển nợ quá hạn.",banking_knowledge_search,39.285459400038235,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.2916666666666667,0.2916666666666667,1.0,1.0,nan,150%|lãi suất cho vay trong hạn|chuyển nợ quá hạn,,
+bench_sel_015,LOTTE Finance,late_interest,numeric_value,easy,product,Lãi suất chậm trả lãi tại LOTTE Finance là bao nhiêu?,Lãi suất áp dụng đối với lãi chậm trả là 10%/năm.,"Chào anh/chị,
+
+Lãi suất chậm trả lãi tại LOTTE Finance là 10%/năm.
+
+Thông tin liên quan:
+Không có thông tin liên quan khác từ các chunk khác.
+
+Lưu ý:
+Không có lưu ý đặc biệt.
+
+Nguồn tham khảo:
+
+* Điều 5. LÃI SUẤT: ""Lãi suất áp dụng đối với Lãi chậm trả lãi là 10%/năm.""",banking_knowledge_search,20.990480899927206,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.34782608695652173,0.34782608695652173,1.0,1.0,nan,10%/năm,,
+bench_sel_016,LOTTE Finance,penalty,numeric_rule,medium,product,"Tại LOTTE Finance, nếu khách hàng thay đổi thông tin liên lạc mà không thông báo trong 05 ngày làm việc thì bị phạt như thế nào?",Khách hàng phải chịu phạt vi phạm hợp đồng bằng 8% trên dư nợ gốc còn lại đối với mỗi vi phạm.,"Chào anh/chị,
+
+Khách hàng phải chịu phạt vi phạm bằng 8% trên dư nợ gốc còn lại đối với mỗi vi phạm nếu thay đổi thông tin liên lạc mà không thông báo cho Công ty trong thời hạn 05 ngày làm việc.
+
+Thông tin liên quan:
+- Khách hàng cần thông báo cho Công ty nếu có bất kỳ sự thay đổi nào về các thông tin đã cung cấp trong toàn bộ thời gian vay vốn.
+
+Nguồn tham khảo:
+
+* Điều 15, PHẠT VI PHẠM VÀ BỒI THƯỜNG THIỆT HẠI: quy định về phạt vi phạm khi khách hàng thay đổi thông tin liên lạc mà không thông báo cho Công ty.
+* Điều 16, QUYỀN, NGHĨA VỤ, TRÁCH NHIỆM KHÁCH HÀNG: quy định về trách nhiệm thông báo thay đổi thông tin của khách hàng.",banking_knowledge_search,36.13977230002638,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.25316455696202533,0.25316455696202533,1.0,1.0,nan,05 ngày làm việc|8%|dư nợ gốc còn lại,,
+bench_sel_017,LOTTE Finance,contract_obligation,yes_no_rule,easy,product,Khách hàng vay tại LOTTE Finance có được chuyển nhượng quyền và nghĩa vụ trong hợp đồng cho người khác không?,"Không. Khách hàng không được chuyển nhượng quyền, nghĩa vụ của mình theo hợp đồng cho bất kỳ bên nào khác.","Chào anh/chị,
+
+Khách hàng không được chuyển nhượng quyền, nghĩa vụ của mình theo Hợp Đồng cho bất kỳ bên nào khác.
+
+Thông tin liên quan:
+- Khách hàng không được sửa đổi, chấm dứt, chuyển nhượng, miễn trừ, hủy bỏ Hợp đồng bảo hiểm, thực hiện biện pháp bảo đảm bằng Hợp đồng bảo hiểm/quyền nhận tiền bảo hiểm, hoặc bất kỳ giao dịch nào khác mà có thể ảnh hưởng đến quyền nhận thanh toán tiền bảo hiểm của Công ty.
+
+Lưu ý:
+- Khách hàng không được chuyển nhượng quyền và nghĩa vụ trong hợp đồng cho người khác.
+
+Nguồn tham khảo:
+
+* Điều 16, Điều kiện giao dịch chung của LOTTE Finance: quy định về quyền, nghĩa vụ, trách nhiệm của khách hàng.
+* Điều 20, Điều kiện giao dịch chung của LOTTE Finance: quy định về bảo hiểm.",banking_knowledge_search,35.36214069998823,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.25925925925925924,0.24691358024691362,1.0,1.0,nan,không được chuyển nhượng|quyền|nghĩa vụ,,
+bench_sel_018,LOTTE Finance,prohibited_loan_purpose,yes_no_rule,easy,product,Khách hàng có được sử dụng vốn vay từ LOTTE Finance để mua vàng miếng không?,Không. Khách hàng cam kết không sử dụng vốn vay để mua vàng miếng.,"Chào anh/chị,
+
+Khách hàng không được sử dụng vốn vay từ LOTTE Finance để mua vàng miếng.
+
+Thông tin liên quan:
+- Khách hàng cũng không được sử dụng vốn vay để thực hiện các hoạt động đầu tư kinh doanh thuộc ngành, nghề cấm đầu tư kinh doanh theo quy định của Luật Đầu tư, để mua, sử dụng các hàng hóa, dịch vụ thuộc ngành, nghề cấm đầu tư kinh doanh theo quy định của Luật Đầu tư, để trả nợ khoản cấp tín dụng tại LOTTE Finance, để trả nợ khoản vay nước ngoài, để gửi tiền, để đầu tư, kinh doanh trái phiếu doanh nghiệp, cổ phiếu, để thanh toán tiền góp vốn theo hợp đồng góp vốn, hợp đồng hợp tác đầu tư hoặc hợp đồng hợp tác kinh doanh để thực hiện dự án, trừ trường hợp được phép theo quy định pháp luật và đúng mục đích vay tại Hợp đồng cho vay.
+
+Lưu ý:
+- Khách hàng chỉ được sử dụng vốn vay đúng mục đích theo quy định tại Điều này và hồ sơ vay vốn/hồ sơ giải ngân đã cung cấp cho LOTTE Finance.
+
+Nguồn tham khảo:
+
+* Điều 2, MỤC ĐÍCH SỬ DỤNG VỐN VAY: quy định chi tiết các mục đích sử dụng vốn vay mà khách hàng không được thực hiện.
+
+* Phần mở đầu / căn cứ ban hành: quy định tổng quát về việc sử dụng vốn vay.",banking_knowledge_search,52.54352700000163,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.09448818897637795,0.08661417322834646,1.0,1.0,nan,không|mua vàng miếng,,
+bench_sel_019,LOTTE Finance,repayment_formula,formula,medium,product,Cách tính số tiền phải trả hàng tháng nếu khách hàng LOTTE Finance được hưởng lãi suất ưu đãi 0% là gì?,"Số tiền phải trả hàng tháng được tính bằng dư nợ gốc cho vay chia cho số kỳ trả nợ, tức P/N.","Chào anh/chị,
+
+Số tiền phải trả hàng tháng nếu khách hàng LOTTE Finance được hưởng lãi suất ưu đãi 0% là:
+
+Số tiền phải trả hàng tháng = P/N
+
+Trong đó:
+
+N: Số kỳ trả nợ,
+
+P: Dư nợ gốc cho vay (VND).
+
+Thông tin liên quan:
+- Trường hợp khách hàng trả nợ đúng hạn và không phát sinh phí, số tiền phải trả hàng tháng là bằng nhau (trừ khi Điều Kiện Riêng có quy định khác).
+- Trường hợp Điều Kiện Riêng quy định lãi suất (R1) cho một số kỳ trả nợ đầu tiên (N1) và lãi suất (R2) cho các kỳ trả nợ còn lại (N2), số tiền phải trả hàng tháng sẽ được tính theo công thức tại khoản 1 Điều này, với N1, R1, và P1 là dư nợ gốc ban đầu, và với N2, R2, và P2 là dư nợ gốc sau khi qua N1 kỳ trả nợ đầu tiên.
+
+Nguồn tham khảo:
+
+* Điều 8, SỐ TIỀN PHẢI TRẢ HÀNG THÁNG: Quy định cách tính số tiền phải trả hàng tháng cho khách hàng được hưởng lãi suất ưu đãi 0%.
+
+* Điều 5, LÃI SUẤT: Giải thích về lãi suất cho vay ưu đãi và cách tính lãi suất cho vay.",banking_knowledge_search,49.27674290002324,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.18181818181818182,0.14718614718614717,1.0,1.0,nan,dư nợ gốc|số kỳ trả nợ,,
+bench_sel_020,LOTTE Finance,loan_currency,fact,easy,product,LOTTE Finance quy định đồng tiền cho vay và đồng tiền trả nợ là loại tiền tệ nào?,Đồng tiền cho vay và đồng tiền trả nợ bắt buộc là Việt Nam Đồng (VND).,"Chào anh/chị,
+
+Đồng tiền cho vay và đồng tiền trả nợ là Việt Nam Đồng (VND).
+
+Thông tin liên quan:
+- Theo Điều 11 Thông tư 39/2016/TT-NHNN, tổ chức tín dụng và khách hàng thỏa thuận về việc cho vay bằng đồng Việt Nam hoặc bằng ngoại tệ phù hợp với quy định tại Thông tư này và quy định của pháp luật có liên quan. Đồng tiền trả nợ là đồng tiền cho vay của khoản vay.
+
+Nguồn tham khảo:
+
+* Điều 3, Điều 2. MỤC ĐÍCH SỬ DỤNG VỐN VAY: Đồng tiền cho vay, đồng tiền trả nợ là Việt Nam Đồng (VND).
+* Điều 11, Thông tư 39/2016/TT-NHNN: Đồng tiền trả nợ là đồng tiền cho vay của khoản vay.",banking_knowledge_search,34.768376899999566,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.19580419580419578,0.19580419580419578,1.0,1.0,nan,Việt Nam Đồng|VND,,
+bench_sel_021,BIDV,account_fee,yes_no_fee,easy,fee_rate,Khách hàng hạng Private của BIDV có phải đóng phí quản lý tài khoản thanh toán VND không?,Không. Khách hàng hạng Private được miễn phí quản lý tài khoản thanh toán VND.,"Chào anh/chị,
+
+Khách hàng hạng Private của BIDV không phải đóng phí quản lý tài khoản thanh toán VND.
+
+Thông tin liên quan:
+- Khách hàng hạng Premier/Premier Elite cũng được miễn phí quản lý tài khoản thanh toán VND.
+- Khách hàng cá nhân thông thường phải đóng phí quản lý tài khoản thanh toán VND tùy theo số dư tài khoản.
+
+Lưu ý:
+- Phí quản lý tài khoản thanh toán VND chỉ áp dụng cho khách hàng cá nhân thông thường, không áp dụng cho khách hàng hạng Private.
+
+Nguồn tham khảo:
+
+* Biểu phí BIDV, mục phí quản lý tài khoản thanh toán VND: [Mức phí dành cho KHCC hạng Private (chưa gồm VAT)] Miễn phí.",banking_knowledge_search,29.014735999982804,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.22556390977443605,0.2105263157894737,1.0,1.0,nan,Private|không|quản lý tài khoản,,
+bench_sel_022,BIDV,cash_withdrawal_fee,numeric_value,easy,fee_rate,Phí rút tiền mặt từ tài khoản thanh toán VND cùng địa bàn tỉnh/thành phố tại BIDV là bao nhiêu?,Giao dịch rút tiền mặt cùng địa bàn tỉnh/thành phố tại BIDV được miễn phí.,"Chào anh/chị,
+
+Phí rút tiền mặt từ tài khoản thanh toán VND cùng địa bàn tỉnh/thành phố tại BIDV là miễn phí.
+
+Thông tin liên quan:
+- Phí rút tiền mặt từ tài khoản thanh toán VND khác địa bàn tỉnh/thành phố là 0.03% số tiền, tối thiểu 10.000 VND.
+
+Nguồn tham khảo:
+
+* Biểu phí BIDV, mục rút tiền mặt cùng địa bàn: Miễn phí.
+* Biểu phí BIDV, mục rút tiền mặt khác địa bàn: 0.03% số tiền, tối thiểu 10.000 VND.",banking_knowledge_search,27.26075649994891,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.25000000000000006,0.25000000000000006,1.0,1.0,nan,miễn phí|cùng địa bàn,,
+bench_sel_023,BIDV,account_closing_fee,numeric_value,easy,fee_rate,Phí đóng tài khoản thanh toán theo yêu cầu của khách hàng cá nhân thông thường tại BIDV là bao nhiêu?,"Phí đóng tài khoản là 50.000 VND hoặc 5 USD/TK, chưa gồm VAT.","Chào anh/chị,
+
+Phí đóng tài khoản thanh toán theo yêu cầu của khách hàng cá nhân thông thường tại BIDV là 50.000VND/5USD/TK.
+
+Thông tin liên quan:
+Không có thông tin liên quan khác từ các chunk khác.
+
+Lưu ý:
+Không có.
+
+Nguồn tham khảo:
+
+* Nội dung biểu phí / lãi suất: Điều kiện giao dịch / Mục phí: Đóng TKTT theo yêu cầu của chủ tài khoản. Mức phí KHCN thông thường: 50.000VND/5USD/TK.",banking_knowledge_search,26.459426699904725,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.15053763440860216,0.15053763440860216,1.0,1.0,nan,50.000,,
+bench_sel_024,BIDV,statement_fee,numeric_value,easy,fee_rate,Phí sao kê định kỳ qua email tại BIDV đối với khách hàng thông thường là bao nhiêu?,Phí sao kê qua email hoặc sao kê định kỳ là 10.000 đồng/lần gửi.,"Chào anh/chị,
+
+Phí sao kê định kỳ qua email tại BIDV đối với khách hàng thông thường là 10.000đ/lần gửi.
+
+Thông tin liên quan:
+- Khách hàng Premier/Premier Elite và khách hàng hạng Private được miễn phí sao kê định kỳ qua email.
+
+Lưu ý:
+- Phí này áp dụng cho khách hàng thông thường, không áp dụng cho khách hàng Premier/Premier Elite và khách hàng hạng Private.
+
+Nguồn tham khảo:
+
+* Biểu phí BIDV, mục sao kê các giao dịch tài khoản: [Nguồn 1]
+* Nội dung biểu phí BIDV, mục sao kê các giao dịch tài khoản: [Nguồn 2]",banking_knowledge_search,28.75599570001941,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.22033898305084745,0.15254237288135594,1.0,1.0,nan,10.000|lần gửi|email,,
+bench_sel_025,BIDV,inheritance_fee,numeric_value,easy,fee_rate,Phí giải quyết hồ sơ nhận thừa kế tại BIDV đối với khách hàng thông thường là bao nhiêu?,Phí giải quyết hồ sơ nhận thừa kế đối với khách hàng thông thường là 100.000 VND/1 tài khoản.,"Chào anh/chị,
+
+Phí giải quyết hồ sơ nhận thừa kế tại BIDV đối với khách hàng thông thường là 100.000VND/1 TK.
+
+Thông tin liên quan:
+- Khách hàng Premier/Premier Elite cũng phải trả 100.000VND/1 TK.
+- Khách hàng hạng Private được miễn phí.
+
+Lưu ý:
+Phí này chỉ áp dụng cho khách hàng thông thường, không áp dụng cho khách hàng hạng Private.
+
+Nguồn tham khảo:
+
+* Bảng phí / lãi suất: Chi tiết mức phí giải quyết hồ sơ nhận thừa kế.
+* Nội dung biểu phí / lãi suất: Chi tiết mức phí giải quyết hồ sơ nhận thừa kế.",banking_knowledge_search,28.29543990001548,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.2764227642276423,0.2764227642276423,1.0,1.0,nan,100.000|nhận thừa kế,,
+bench_sel_026,BIDV,inactive_account_fee,numeric_value,easy,fee_rate,BIDV quy định mức phí quản lý tài khoản không hoạt động đối với khách hàng thông thường là bao nhiêu?,Mức phí quản lý tài khoản không hoạt động là 30.000 đồng/quý.,"Chào anh/chị,
+
+Phí quản lý tài khoản không hoạt động trong quý đối với khách hàng cá nhân thông thường là 30.000đ/quý.
+
+Thông tin liên quan:
+- Phí này dự kiến áp dụng từ quý 3/2025, thu tự động tập trung tại TSC, áp dụng với các tài khoản không có phát sinh giao dịch ghi nợ/có chủ động từ khách hàng (không bao gồm các giao dịch tự động trả nợ gốc lãi, thu phí,... của hệ thống).
+
+Nguồn tham khảo:
+
+* [Bảng phí / lãi suất, Biểu phí dịch vụ khách hàng cá nhân BIDV]: Mức phí quản lý tài khoản không hoạt động trong quý đối với khách hàng cá nhân thông thường.
+* [Nội dung biểu phí / lãi suất, Biểu phí dịch vụ khách hàng cá nhân BIDV]: Thông tin chi tiết về mức phí và điều kiện áp dụng.",banking_knowledge_search,35.247963699977845,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.15094339622641506,0.13836477987421383,1.0,1.0,nan,30.000|quý|không hoạt động,,
+bench_sel_027,BIDV,cash_withdrawal_fee,numeric_rule,medium,fee_rate,Rút tiền mặt từ tài khoản thanh toán VND khác địa bàn tỉnh/thành phố tại BIDV đối với khách hàng thông thường có mức phí thế nào?,"Mức phí áp dụng là 0,03% số tiền rút, tối thiểu 10.000 VND.","Chào anh/chị,
+
+Phí rút tiền mặt từ tài khoản thanh toán VND khác địa bàn tỉnh/thành phố đối với khách hàng thông thường là 0.03% số tiền, tối thiểu 10.000 VND, tối đa 1.000.000 VND.
+
+Thông tin liên quan:
+- Nếu rút tiền mặt từ tài khoản thanh toán VND cùng địa bàn tỉnh/thành phố thì miễn phí.
+- Nếu rút tiền mặt từ tài khoản thanh toán VND trong ngày đối với nguồn tiền chuyển đến từ ngân hàng trong nước tại các chi nhánh địa bàn khác Hà Nội và Hồ Chí Minh cũng là 0.03% số tiền, tối thiểu 10.000 VND, tối đa 1.000.000 VND.
+
+Lưu ý:
+- Phí này không áp dụng trên số tiền khách hàng rút và tiếp tục gửi tiết kiệm tại BIDV.
+
+Nguồn tham khảo:
+
+* Bảng phí / lãi suất, điều kiện giao dịch / Mục phí: Rút tiền mặt từ tài khoản thanh toán VND khác địa bàn tỉnh/tp.: [thông tin chính về mức phí cho khách hàng thông thường].
+* Bảng phí / lãi suất, điều kiện giao dịch / Mục phí: Rút tiền mặt từ tài khoản thanh toán VND trong ngày đối với nguồn tiền chuyển đến từ ngân hàng trong nước: [thông tin chính về mức phí cho khách hàng thông thường].",banking_knowledge_search,49.911706599988975,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.1282051282051282,0.10256410256410256,0.5,0.0,nan,"0,03%|10.000","0,03%",
+bench_sel_028,Vietcombank,mortgage_interest,numeric_value,easy,fee_rate,Lãi suất vay cố định trong năm đầu đối với khoản vay mua nhà dự án tại VCB Đông Bình Dương là bao nhiêu?,"Lãi suất cố định trong 01 năm đầu là 9,0%/năm.","Chào anh/chị,
+
+Lãi suất vay cố định trong năm đầu đối với khoản vay mua nhà dự án tại VCB Đông Bình Dương là 9,0%/năm.
+
+Thông tin liên quan:
+- Từ năm thứ 2 trở đi: Lãi suất tiết kiệm kỳ hạn 24 tháng trả lãi sau + 4%/năm.
+
+Nguồn tham khảo:
+
+* ""Nội dung biểu phí / lãi suất, Hướng dẫn hồ sơ vay vốn dành cho khách hàng cá nhân, Ngân hàng VCB Chi nhánh Đông Bình Dương"": lãi suất vay cố định trong năm đầu và lãi suất từ năm thứ 2 trở đi.",banking_knowledge_search,26.870384000008926,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.2018348623853211,0.2018348623853211,1.0,1.0,nan,"9,0%/năm|mua nhà dự án",,
+bench_sel_029,Vietcombank,prepayment_fee,numeric_rule,easy,fee_rate,Phí trả nợ trước hạn trong năm đầu tiên tại VCB Đông Bình Dương là bao nhiêu?,"Trong năm đầu tiên, phí trả nợ trước hạn là 1% số tiền trả nợ trước hạn, tối thiểu 200.000 đồng.","Chào anh/chị,
+
+Phí trả nợ trước hạn trong năm đầu tiên tại VCB Đông Bình Dương là 1% số tiền trả nợ trước hạn (tối thiểu 200.000 đồng).
+
+Thông tin liên quan:
+- Trong năm thứ 02 đến hết năm thứ 05: 0,5% số tiền trả nợ trước hạn (tối thiểu 200.000 đồng).
+- Từ năm thứ 06 trở đi: Miễn phí.
+
+Nguồn tham khảo:
+
+* ""Nội dung biểu phí / lãi suất"": Thông tin về phí trả nợ trước hạn trong năm đầu tiên.
+* ""Điều 14, Thông tư 39/2016/TT-NHNN"": Danh sách các khoản phí liên quan đến hoạt động cho vay.",banking_knowledge_search,31.86739040003158,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.3464566929133859,0.2992125984251969,1.0,1.0,nan,1%|200.000|năm đầu,,
+bench_sel_030,Vietcombank,loan_tenor,numeric_value,easy,fee_rate,Thời hạn vay tối đa đối với khoản vay mua nhà dự án tại VCB Đông Bình Dương là bao nhiêu năm?,Thời hạn vay tối đa là 15 năm đối với mục đích mua nhà dự án.,"Chào anh/chị,
+
+Thời hạn vay tối đa đối với khoản vay mua nhà dự án tại VCB Đông Bình Dương là 15 năm.
+
+Thông tin liên quan:
+- Theo Điều 10 Thông tư 39/2016/TT-NHNN, cho vay dài hạn là các khoản vay có thời hạn cho vay trên 05 (năm) năm.
+
+Nguồn tham khảo:
+
+* ""HƯỚNG DẪN HỒ SƠ VAY VỐN DÀNH CHO KHÁCH HÀNG CÁ NHÂN"": thời hạn vay tối đa là 15 năm đối với mục đích mua nhà dự án.
+* ""Điều 10, Thông tư 39/2016/TT-NHNN"": quy định về thời hạn cho vay dài hạn.",banking_knowledge_search,32.334553099935874,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.2711864406779661,0.2711864406779661,1.0,1.0,nan,15 năm|mua nhà dự án,,
+bench_sel_031,Vietcombank,loan_documents,numeric_value,easy,fee_rate,"Nếu khách hàng vay có thu nhập từ công ty, VCB Đông Bình Dương yêu cầu báo cáo thuế GTGT của mấy tháng gần nhất?",Khách hàng cần cung cấp báo cáo thuế GTGT kèm phụ lục chi tiết theo hóa đơn của 6 tháng gần nhất.,"Chào anh/chị,
+
+VCB Đông Bình Dương yêu cầu khách hàng cung cấp báo cáo thuế GTGT kèm phụ lục chi tiết theo hóa đơn 6 tháng gần nhất.
+
+Thông tin liên quan:
+Không có thông tin liên quan khác từ các chunk khác.
+
+Lưu ý:
+Không có lưu ý đặc biệt.
+
+Nguồn tham khảo:
+
+* Hướng dẫn hồ sơ vay vốn dành cho khách hàng cá nhân - VCB Chi nhánh Đông Bình Dương: Yêu cầu báo cáo thuế GTGT kèm phụ lục chi tiết theo hóa đơn 6 tháng gần nhất.",banking_knowledge_search,24.22243740002159,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.35398230088495575,0.35398230088495575,1.0,1.0,nan,6 tháng|báo cáo thuế GTGT,,
+bench_sel_032,Vietcombank,loan_documents,list,medium,fee_rate,Khách hàng cá nhân cần chuẩn bị giấy tờ gì trong hồ sơ pháp lý khi vay vốn tại VCB Chi nhánh Đông Bình Dương?,"Hồ sơ pháp lý gồm chứng minh nhân dân của khách hàng, hộ khẩu gia đình và đăng ký kết hôn; áp dụng cho cả hai vợ chồng khi có liên quan.","Chào anh/chị,
+
+Khách hàng cá nhân cần chuẩn bị giấy tờ sau trong hồ sơ pháp lý khi vay vốn tại VCB Chi nhánh Đông Bình Dương:
+
+- CMND của khách hàng (2 vợ chồng);
+- Hộ khẩu gia đình của khách hàng (2 vợ chồng);
+- Đăng ký kết hôn.
+
+Thông tin liên quan:
+- Hồ sơ vay vốn cũng yêu cầu các giấy tờ khác như xác nhận đặt chỗ hoặc giấy tờ tương đương, biên lai đặt cọc, thanh toán tiền, hợp đồng mua bán nhà ở, giấy chứng nhận đăng ký kinh doanh, hợp đồng lao động, báo cáo tài chính, biên lai nộp thuế, hợp đồng thế chấp, hợp đồng tín dụng, hợp đồng thế chấp (nếu đang vay vốn tại Ngân hàng khác).
+
+Lưu ý:
+- Các giấy tờ trên chỉ là yêu cầu cho hồ sơ pháp lý, không bao gồm hồ sơ vay vốn và hồ sơ tài sản thế chấp.
+
+Nguồn tham khảo:
+
+* ""Hướng dẫn hồ sơ vay vốn dành cho khách hàng cá nhân, Ngân hàng VCB Chi nhánh Đông Bình Dương"": Yêu cầu giấy tờ pháp lý cho khách hàng cá nhân khi vay vốn.
+* ""Điều 32b, Thông tư 06/2023/TT-NHNN"": Quy định về nhận biết, xác minh thông tin nhận biết khách hàng.",banking_knowledge_search,47.751023999997415,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.2204081632653061,0.14693877551020407,1.0,1.0,nan,CMND|hộ khẩu|đăng ký kết hôn,,
+bench_sel_033,TT39_TT06,lending_regulation,fact,easy,legal,Thông tư 39/2016/TT-NHNN không điều chỉnh hoạt động cho vay nào?,Thông tư 39/2016/TT-NHNN không điều chỉnh hoạt động cho vay giữa các tổ chức tín dụng.,"Chào anh/chị,
+
+Thông tư 39/2016/TT-NHNN không điều chỉnh hoạt động cho vay giữa các tổ chức tín dụng.
+
+Thông tin liên quan:
+- Thông tư này quy định về hoạt động cho vay của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài đối với khách hàng.
+
+Nguồn tham khảo:
+* Điều 1, Thông tư 39/2016/TT-NHNN: Phạm vi điều chỉnh và đối tượng áp dụng.",banking_knowledge_search,22.61119059997145,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.42222222222222217,0.42222222222222217,1.0,1.0,nan,cho vay giữa các tổ chức tín dụng,,
+bench_sel_034,TT39_TT06,borrower_condition,numeric_rule,easy,legal,Độ tuổi tối thiểu của khách hàng cá nhân để đủ điều kiện vay vốn là bao nhiêu?,Khách hàng cá nhân phải từ đủ 15 tuổi trở lên nếu không bị mất hoặc hạn chế năng lực hành vi dân sự.,"Chào anh/chị,
+
+Độ tuổi tối thiểu của khách hàng cá nhân để đủ điều kiện vay vốn là từ đủ 18 tuổi trở lên.
+
+Thông tin liên quan:
+- Khách hàng từ đủ 15 tuổi đến chưa đủ 18 tuổi không bị mất hoặc hạn chế năng lực hành vi dân sự cũng có thể vay vốn nhưng phải đáp ứng các điều kiện khác.
+
+Lưu ý:
+- Độ tuổi tối thiểu là 18 tuổi, không phải 15 tuổi.
+
+Nguồn tham khảo:
+
+* Điều 7, Thông tư 39/2016/TT-NHNN: quy định điều kiện vay vốn của khách hàng cá nhân.",banking_knowledge_search,28.037914599990472,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.3709677419354839,0.33870967741935487,1.0,1.0,nan,từ đủ 15 tuổi|năng lực hành vi dân sự,,
+bench_sel_035,TT39_TT06,loan_tenor,numeric_value,easy,legal,Cho vay ngắn hạn là các khoản vay có thời hạn bao lâu?,Cho vay ngắn hạn là khoản vay có thời hạn cho vay tối đa 01 năm.,"Chào anh/chị,
+
+Cho vay ngắn hạn là các khoản vay có thời hạn cho vay tối đa 01 (một) năm.
+
+Thông tin liên quan:
+- Có thông tin về cho vay trung hạn và dài hạn, tuy nhiên không liên quan đến câu hỏi về cho vay ngắn hạn.
+
+Lưu ý:
+Không có.
+
+Nguồn tham khảo:
+
+* [Điều 10, Thông tư 39/2016/TT-NHNN]: Định nghĩa cho vay ngắn hạn là các khoản vay có thời hạn cho vay tối đa 01 (một) năm.",banking_knowledge_search,25.19199409999419,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.32,0.32,0.5,0.0,nan,1 năm|ngắn hạn,1 năm,
+bench_sel_036,TT39_TT06,prohibited_loan_purpose,yes_no_rule,easy,legal,Tổ chức tín dụng có được cho vay để mua vàng miếng không?,Không. Tổ chức tín dụng không được cho vay đối với nhu cầu vốn để mua vàng miếng.,"Chào anh/chị,
+
+Tổ chức tín dụng không được cho vay để mua vàng miếng.
+
+Thông tin liên quan:
+- Tổ chức tín dụng cũng không được cho vay để thực hiện các hoạt động đầu tư kinh doanh thuộc ngành, nghề mà pháp luật cấm đầu tư kinh doanh, để thanh toán các chi phí, đáp ứng các nhu cầu tài chính của các giao dịch, hành vi mà pháp luật cấm, để mua, sử dụng các hàng hóa, dịch vụ thuộc ngành, nghề mà pháp luật cấm đầu tư kinh doanh, để trả nợ khoản vay tại chính tổ chức tín dụng cho vay (trừ trường hợp cho vay để thanh toán lãi tiền vay phát sinh trong quá trình thi công xây dựng công trình), để trả nợ khoản vay nước ngoài (trừ trường hợp cho vay để trả nợ trước hạn khoản vay đáp ứng đầy đủ các điều kiện).
+
+Lưu ý:
+- Không được nhầm lẫn với các trường hợp cho vay khác được phép theo quy định pháp luật.
+
+Nguồn tham khảo:
+
+* Điều 8, Thông tư 39/2016/TT-NHNN: quy định những nhu cầu vốn không được cho vay của tổ chức tín dụng.
+* Điều 8, Thông tư 06/2023/TT-NHNN: sửa đổi, bổ sung một số điều của Thông tư 39/2016/TT-NHNN, trong đó giữ nguyên quy định về việc không cho vay để mua vàng miếng.",banking_knowledge_search,53.32062760007102,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.13385826771653545,0.13385826771653545,1.0,1.0,nan,không được cho vay|mua vàng miếng,,
+bench_sel_037,TT39_TT06,repayment_currency,rule,medium,legal,Đồng tiền dùng để trả nợ khoản vay được quy định như thế nào?,Đồng tiền trả nợ là đồng tiền cho vay của khoản vay. Nếu trả bằng đồng tiền khác thì thực hiện theo thỏa thuận giữa các bên phù hợp pháp luật.,"Chào anh/chị,
+
+Đồng tiền trả nợ là đồng tiền cho vay của khoản vay.
+
+Thông tin liên quan:
+- Tổ chức tín dụng và khách hàng thỏa thuận về việc cho vay bằng đồng Việt Nam hoặc bằng ngoại tệ phù hợp với quy định tại Thông tư này và quy định của pháp luật có liên quan.
+- Khách hàng phải sử dụng vốn vay đúng mục đích đã cam kết, hoàn trả nợ gốc, lãi, phí đầy đủ, đúng hạn theo thỏa thuận.
+
+Nguồn tham khảo:
+
+* Điều 11, Thông tư 39/2016/TT-NHNN: quy định về đồng tiền cho vay, trả nợ.
+* Điều 16, Điều kiện giao dịch chung Vay cam cố - Dự ký dư tiền gửi tiết kiệm EZ Saving thực hiện trên ứng dụng BAOVIET Smart: quy định về nghĩa vụ trả nợ của khách hàng.",banking_knowledge_search,34.39125159999821,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.29239766081871343,0.2105263157894737,1.0,1.0,nan,đồng tiền cho vay|thỏa thuận,,
+bench_sel_038,TT39_TT06,late_interest,numeric_rule,easy,legal,Lãi suất chậm trả tiền lãi do tổ chức tín dụng và khách hàng thỏa thuận không được vượt quá mức bao nhiêu?,Lãi suất chậm trả tiền lãi không được vượt quá 10%/năm tính trên số dư lãi chậm trả.,"Chào anh/chị,
+
+Đáp án trực tiếp: Lãi suất chậm trả tiền lãi do tổ chức tín dụng và khách hàng thỏa thuận không được vượt quá 10%/năm.
+
+Thông tin liên quan:
+- Trường hợp khách hàng không trả đúng hạn tiền lãi theo quy định, thì phải trả lãi chậm trả theo mức lãi suất do tổ chức tín dụng và khách hàng thỏa thuận nhưng không vượt quá 10%/năm tính trên số dư lãi chậm trả tương ứng với thời gian chậm trả.
+
+Lưu ý:
+Không nhầm lẫn với lãi suất áp dụng đối với dư nợ gốc bị quá hạn là 150% lãi suất cho vay trong hạn tại thời điểm chuyển nợ quá hạn.
+
+Nguồn tham khảo:
+
+* Điều 13, Thông tư 39/2016/TT-NHNN: quy định về lãi suất chậm trả tiền lãi không vượt quá 10%/năm.
+* Điều 5, Điều kiện giao dịch vay mua nhà/vay mua bất động sản của LOTTE Finance: quy định về lãi suất chậm trả lãi là 10%/năm.",banking_knowledge_search,40.535260399919935,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.19895287958115185,0.19895287958115185,1.0,1.0,nan,10%/năm,,
+bench_sel_039,TT39_TT06,overdue_interest,numeric_rule,easy,legal,Lãi suất áp dụng đối với dư nợ gốc bị quá hạn được quy định tối đa là bao nhiêu?,Lãi suất áp dụng đối với dư nợ gốc bị quá hạn không vượt quá 150% lãi suất cho vay trong hạn tại thời điểm chuyển nợ quá hạn.,"Chào anh/chị,
+
+Lãi suất áp dụng đối với dư nợ gốc bị quá hạn tối đa là 150% lãi suất cho vay trong hạn tại thời điểm chuyển nợ quá hạn.
+
+Thông tin liên quan:
+- Lãi suất áp dụng đối với lãi chậm trả lãi là 10%/năm.
+
+Nguồn tham khảo:
+
+* Điều 5, Điều kiện giao dịch vay mua nhà/vay mua bất động sản của LOTTE Finance: quy định lãi suất áp dụng đối với dư nợ gốc bị quá hạn.
+* Điều 13, Thông tư 39/2016/TT-NHNN: quy định lãi suất áp dụng đối với dư nợ gốc bị quá hạn không vượt quá 150% lãi suất cho vay trong hạn tại thời điểm chuyển nợ quá hạn.",banking_knowledge_search,31.457775700022466,8,2,0.5,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.3841059602649007,0.3841059602649007,1.0,1.0,nan,150%|lãi suất cho vay trong hạn|chuyển nợ quá hạn,,
+bench_sel_040,TT39_TT06,debt_collection_order,ordered_list,easy,legal,"Đối với khoản nợ vay bị quá hạn trả nợ, tổ chức tín dụng thu hồi nợ theo thứ tự nào?","Tổ chức tín dụng thu nợ gốc trước, nợ lãi tiền vay sau.","Chào anh/chị,
+
+Đối với khoản nợ vay bị quá hạn trả nợ, tổ chức tín dụng thực hiện theo thứ tự nợ gốc thu trước, nợ lãi tiền vay thu sau.
+
+Thông tin liên quan:
+- Theo Điều 9 của sản phẩm vay mua nhà/vay mua bất động sản của LOTTE Finance, việc thu nợ được thực hiện theo thứ tự ưu tiên như sau: phí, các khoản phạt, các khoản bồi thường thiệt hại, các khoản phải trả khác, tiền lãi chậm trả, nợ lãi, nợ gốc. Trường hợp pháp luật không quy định,LOTTE Finance quyết định thứ tự thu nợ.
+
+Lưu ý:
+- Thứ tự thu nợ gốc và lãi tiền vay bị quá hạn được quy định cụ thể tại Điều 18 của Thông tư 39/2016/TT-NHNN.
+
+Nguồn tham khảo:
+
+* Điều 18, Thông tư 39/2016/TT-NHNN: quy định về thứ tự thu nợ gốc và lãi tiền vay bị quá hạn.
+* Điều 9, sản phẩm vay mua nhà/vay mua bất động sản của LOTTE Finance: quy định về thứ tự ưu tiên thu nợ.",banking_knowledge_search,43.25416349992156,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.13265306122448978,0.12244897959183675,1.0,1.0,nan,nợ gốc|thu trước|nợ lãi|thu sau,,
+bench_sel_041,TT39_TT06,digital_lending_limit,numeric_value,medium,legal,Dư nợ cho vay bằng phương tiện điện tử đối với cá nhân vay phục vụ nhu cầu đời sống tối đa là bao nhiêu?,Dư nợ cho vay bằng phương tiện điện tử đối với một cá nhân vay phục vụ nhu cầu đời sống không vượt quá 100.000.000 đồng Việt Nam tại một tổ chức tín dụng.,"Chào anh/chị,
+
+Dư nợ cho vay bằng phương tiện điện tử đối với cá nhân vay phục vụ nhu cầu đời sống tối đa là 100.000.000 (một trăm triệu) đồng Việt Nam tại một tổ chức tín dụng.
+
+Thông tin liên quan:
+- Hồ sơ đề nghị vay vốn và thỏa thuận cho vay phải được lập thành văn bản hoặc hợp đồng điện tử theo quy định pháp luật.
+
+Lưu ý:
+- Số dư nợ cho vay tối đa chỉ áp dụng cho cá nhân vay phục vụ nhu cầu đời sống và được nhận biết, xác minh thông tin theo quy định.
+
+Nguồn tham khảo:
+
+* Điều 32c, Thông tư 06/2023/TT-NHNN: quy định về dư nợ cho vay đối với cá nhân vay vốn phục vụ nhu cầu đời sống.",banking_knowledge_search,33.68267540005036,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.3859649122807018,0.37426900584795325,1.0,1.0,nan,100.000.000|một tổ chức tín dụng|phục vụ nhu cầu đời sống,,
+bench_sel_042,TT39_TT06,prohibited_loan_purpose,yes_no_rule,easy,legal,Trưởng ban kiểm soát của quỹ tín dụng nhân dân có được tham gia biểu quyết các quyết định trong cuộc họp của Hội đồng quản trị không?,"Không được quyền biểu quyết. Theo Khoản 11 Điều 92, Trưởng ban kiểm soát được phép tham dự các cuộc họp của Hội đồng quản trị nhưng không có quyền biểu quyết.","Chào anh/chị,
+
+Trưởng ban kiểm soát của quỹ tín dụng nhân dân không được tham gia biểu quyết các quyết định trong cuộc họp của Hội đồng quản trị.
+
+Thông tin liên quan:
+- Trưởng ban kiểm soát có quyền tham dự cuộc họp của Hội đồng quản trị để phát biểu ý kiến và yêu cầu ghi lại ý kiến của mình trong biên bản cuộc họp nếu ý kiến đó khác với nghị quyết, quyết định của Hội đồng quản trị và báo cáo Đại hội thành viên.
+
+Lưu ý:
+- Trưởng ban kiểm soát chỉ tham dự cuộc họp của Hội đồng quản trị để phát biểu ý kiến và không được biểu quyết.
+
+Nguồn tham khảo:
+
+* Điều 92, Luật Tổ chức tín dụng là hợp tác xã: quy định nhiệm vụ, quyền hạn của Ban kiểm soát của tổ chức tín dụng là hợp tác xã.
+* Điều 53, Luật Tổ chức tín dụng: quy định quyền, nghĩa vụ của Trưởng ban kiểm soát.",banking_knowledge_search,35.55117340001743,8,0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.2727272727272727,0.2121212121212121,1.0,1.0,nan,không được,,
+bench_sel_043,TT39_TT06,refinancing_rule,conditional_rule,hard,legal,Tổ chức tín dụng có được cho vay để trả nợ khoản vay tại tổ chức tín dụng khác không?,"Được phép nếu khoản vay dùng để trả nợ trước hạn, thời hạn cho vay không vượt quá thời hạn còn lại của khoản vay cũ và khoản vay cũ chưa cơ cấu lại thời hạn trả nợ.","Chào anh/chị,
+
+Tổ chức tín dụng không được cho vay để trả nợ khoản vay tại tổ chức tín dụng khác, trừ trường hợp cho vay để trả nợ trước hạn khoản vay đáp ứng đầy đủ các điều kiện sau đây:
+
+- Là khoản vay phục vụ hoạt động kinh doanh;
+- Thời hạn cho vay không vượt quá thời hạn cho vay còn lại của khoản vay cũ;
+- Là khoản vay chưa thực hiện cơ cấu lại thời hạn trả nợ.
+
+Thông tin liên quan:
+- Tổ chức tín dụng cũng không được cho vay để trả nợ khoản nợ vay tại chính tổ chức tín dụng cho vay, trừ trường hợp cho vay để thanh toán lãi tiền vay phát sinh trong quá trình thi công xây dựng công trình, mà chi phí lãi tiền vay được tính trong dự toán xây dựng công trình được cấp có thẩm quyền phê duyệt theo quy định của pháp luật.
+
+Lưu ý:
+- Cần phân biệt rõ các điều kiện cho vay để tránh nhầm lẫn giữa các trường hợp cho phép và không cho phép.
+
+Nguồn tham khảo:
+
+* Điều 8, Thông tư 39/2016/TT-NHNN: quy định về những nhu cầu vốn không được cho vay.
+* Điều 27, Thông tư 39/2016/TT-NHNN: quy định về phương thức cho vay.",banking_knowledge_search,50.343993599992245,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.2702702702702703,0.25482625482625487,1.0,1.0,nan,được|trả nợ trước hạn|không vượt quá thời hạn|cơ cấu lại,,
+bench_sel_044,KDBDS_2023,real_estate_deposit,numeric_rule,easy,legal,Chủ đầu tư dự án bất động sản chỉ được thu tiền đặt cọc tối đa bao nhiêu phần trăm giá bán nhà ở hình thành trong tương lai?,Chủ đầu tư chỉ được thu tiền đặt cọc không quá 5% giá bán hoặc giá cho thuê mua.,"Chào anh/chị,
+
+Chủ đầu tư dự án bất động sản chỉ được thu tiền đặt cọc không quá 5% giá bán, cho thuê mua nhà ở, công trình xây dựng, phần diện tích sàn xây dựng trong công trình xây dựng từ bên đặt cọc.
+
+Thông tin liên quan:
+- Việc thanh toán trong mua bán nhà ở, công trình xây dựng, phần diện tích sàn xây dựng trong công trình xây dựng hình thành trong tương lai được thực hiện nhiều lần, lần đầu không quá 30% giá trị hợp đồng bao gồm cả tiền đặt cọc.
+
+Lưu ý:
+- Đáp án chỉ áp dụng cho việc thu tiền đặt cọc, không phải thanh toán lần đầu tiên.
+
+Nguồn tham khảo:
+
+* Điều 23, Luật Kinh doanh bất động sản 2023: quy định về việc thu tiền đặt cọc không quá 5% giá bán, cho thuê mua nhà ở, công trình xây dựng, phần diện tích sàn xây dựng trong công trình xây dựng.",banking_knowledge_search,39.02357950003352,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.19780219780219782,0.19780219780219782,1.0,1.0,nan,5%|tiền đặt cọc,,
+bench_sel_045,KDBDS_2023,real_estate_payment,numeric_rule,easy,legal,Lần thanh toán đầu tiên khi mua bán nhà ở hình thành trong tương lai không được quá bao nhiêu phần trăm giá trị hợp đồng?,"Lần thanh toán đầu tiên không quá 30% giá trị hợp đồng, bao gồm cả tiền đặt cọc.","Chào anh/chị,
+
+Lần thanh toán đầu tiên khi mua bán nhà ở hình thành trong tương lai không được quá 30% giá trị hợp đồng.
+
+Thông tin liên quan:
+- Tiền đặt cọc không vượt quá 5% giá bán, cho thuê mua nhà ở, công trình xây dựng, phần diện tích sàn xây dựng trong công trình xây dựng từ bên đặt cọc để mua, thuê mua khi nhà ở, công trình xây dựng đã có đủ các điều kiện đưa vào kinh doanh theo quy định của Luật này.
+
+Nguồn tham khảo:
+
+* Điều 25, Luật Kinh doanh bất động sản 2023: quy định về việc thanh toán trong mua bán nhà ở, công trình xây dựng hình thành trong tương lai.
+* Điều 23, Luật Kinh doanh bất động sản 2023: quy định về việc đặt cọc khi mua bán nhà ở, công trình xây dựng hình thành trong tương lai.",banking_knowledge_search,38.40738190000411,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.17751479289940827,0.17751479289940827,1.0,1.0,nan,30%|giá trị hợp đồng,,
+bench_sel_046,KDBDS_2023,real_estate_payment,numeric_rule,easy,legal,"Nếu bên mua chưa được cấp Giấy chứng nhận quyền sử dụng đất, bên bán không được thu quá bao nhiêu phần trăm giá trị hợp đồng?",Bên bán hoặc bên cho thuê mua không được thu quá 95% giá trị hợp đồng.,"Chào anh/chị,
+
+Bên mua chưa được cấp Giấy chứng nhận quyền sử dụng đất thì bên bán không được thu quá 95% giá trị hợp đồng.
+
+Thông tin liên quan:
+Không có.
+
+Lưu ý:
+Không có.
+
+Nguồn tham khảo:
+
+* Điều 25, Luật Kinh doanh bất động sản 2023: quy định về thanh toán trong mua bán, thuê mua nhà ở, công trình xây dựng hình thành trong tương lai.",banking_knowledge_search,22.991321000037715,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.32558139534883723,0.2558139534883721,1.0,1.0,nan,95%|giá trị hợp đồng|Giấy chứng nhận,,
+bench_sel_047,KDBDS_2023,lease_purchase_payment,numeric_rule,easy,legal,"Trong thuê mua nhà ở, bên thuê mua phải thanh toán trước tối đa bao nhiêu phần trăm giá trị hợp đồng?",Bên thuê mua thanh toán trước không quá 50% giá trị hợp đồng thuê mua nhà ở.,"Chào anh/chị,
+
+Bên thuê mua phải thanh toán trước tối đa 50% giá trị hợp đồng.
+
+Thông tin liên quan:
+Không có.
+
+Lưu ý:
+Không có.
+
+Nguồn tham khảo:
+
+* Điều 25, Luật Kinh doanh bất động sản 2023: quy định về thanh toán trong thuê mua nhà ở, công trình xây dựng, phần diện tích sàn xây dựng trong công trình xây dựng hình thành trong tương lai.",banking_knowledge_search,22.95859310007654,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.372093023255814,0.34883720930232553,1.0,1.0,nan,50%,,
+bench_sel_048,KDBDS_2023,broker_certificate,yes_no_rule,easy,legal,Cá nhân hành nghề môi giới bất động sản có bắt buộc phải có chứng chỉ không?,Có. Cá nhân hành nghề môi giới bất động sản phải có chứng chỉ hành nghề môi giới bất động sản.,"Chào anh/chị,
+
+Cá nhân hành nghề môi giới bất động sản bắt buộc phải có chứng chỉ hành nghề môi giới bất động sản.
+
+Thông tin liên quan:
+- Điều 70 quy định về việc cá nhân dự thi sát hạch và cấp chứng chỉ hành nghề môi giới bất động sản.
+
+Lưu ý:
+- Chứng chỉ hành nghề là điều kiện bắt buộc để cá nhân hành nghề môi giới bất động sản theo Điều 61.
+
+Nguồn tham khảo:
+
+* Điều 61, Luật Kinh doanh bất động sản 2023: quy định điều kiện của tổ chức, cá nhân kinh doanh dịch vụ môi giới bất động sản.
+* Điều 70, Luật Kinh doanh bất động sản 2023: quy định về việc cá nhân dự thi sát hạch và cấp chứng chỉ hành nghề môi giới bất động sản.",banking_knowledge_search,32.593649599934,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.2547770700636943,0.2547770700636943,1.0,1.0,nan,phải có|chứng chỉ hành nghề|môi giới bất động sản,,
+bench_sel_049,KDBDS_2023,broker_condition,numeric_rule,easy,legal,Doanh nghiệp kinh doanh dịch vụ môi giới bất động sản phải có tối thiểu bao nhiêu cá nhân có chứng chỉ môi giới?,Doanh nghiệp kinh doanh dịch vụ môi giới bất động sản phải có tối thiểu 01 cá nhân có chứng chỉ môi giới bất động sản.,"Chào anh/chị,
+
+Doanh nghiệp kinh doanh dịch vụ môi giới bất động sản phải có tối thiểu 01 cá nhân có chứng chỉ môi giới bất động sản.
+
+Thông tin liên quan:
+Không có.
+
+Lưu ý:
+Không có.
+
+Nguồn tham khảo:
+
+* Điều 61, Luật Kinh doanh bất động sản 2023: quy định về điều kiện của tổ chức, cá nhân kinh doanh dịch vụ môi giới bất động sản.",banking_knowledge_search,20.847309600096196,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.5416666666666666,0.5416666666666666,1.0,1.0,nan,1 cá nhân|chứng chỉ môi giới,,
+bench_sel_050,KDBDS_2023,real_estate_contract,yes_no_rule,medium,legal,Chủ đầu tư dự án bất động sản có được ủy quyền cho cá nhân khác ký hợp đồng đặt cọc mua bán nhà ở hình thành trong tương lai không?,"Không. Chủ đầu tư không được ủy quyền cho tổ chức, cá nhân khác ký hợp đồng đặt cọc, mua bán hoặc thuê mua nhà ở hình thành trong tương lai.","Chào anh/chị,
+
+Chủ đầu tư dự án bất động sản không được ủy quyền cho cá nhân khác ký hợp đồng đặt cọc mua bán nhà ở hình thành trong tương lai.
+
+Thông tin liên quan:
+- Chủ đầu tư cũng không được ủy quyền cho tổ chức, cá nhân khác ký hợp đồng đặt cọc, mua bán, chuyển nhượng, cho thuê mua nhà ở, công trình xây dựng, phần diện tích sàn xây dựng trong công trình xây dựng, quyền sử dụng đất đã có hạ tầng kỹ thuật trong dự án bất động sản.
+
+Nguồn tham khảo:
+
+* Điều 23, Luật Kinh doanh bất động sản 2023: quy định không ủy quyền cho tổ chức, cá nhân khác ký hợp đồng đặt cọc, hợp đồng mua bán, thuê mua nhà ở, công trình xây dựng, phần diện tích sàn xây dựng trong công trình xây dựng hình thành trong tương lai.
+* Điều 17, Luật Kinh doanh bất động sản 2023: quy định không được ủy quyền cho tổ chức, cá nhân khác ký hợp đồng đặt cọc, mua bán, chuyển nhượng, cho thuê mua nhà ở, công trình xây dựng, phần diện tích sàn xây dựng trong công trình xây dựng, quyền sử dụng đất đã có hạ tầng kỹ thuật trong dự án bất động sản.",banking_knowledge_search,47.84089370002039,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.24096385542168675,0.24096385542168675,1.0,1.0,nan,không được ủy quyền|hợp đồng đặt cọc|mua bán,,
+bench_sel_051,TCTD_2024,shareholding_limit,numeric_rule,easy,legal,Một cổ đông cá nhân được sở hữu tối đa bao nhiêu phần trăm vốn điều lệ của một tổ chức tín dụng?,Một cổ đông là cá nhân không được sở hữu cổ phần vượt quá 05% vốn điều lệ của một tổ chức tín dụng.,"Chào anh/chị,
+
+Một cổ đông cá nhân không được sở hữu cổ phần vượt quá 05% vốn điều lệ của một tổ chức tín dụng.
+
+Thông tin liên quan:
+- Điều 63 quy định chi tiết về tỷ lệ sở hữu cổ phần của cổ đông là cá nhân, tổ chức và cổ đông lớn.
+- Các trường hợp ngoại lệ không áp dụng quy định tại khoản 1 Điều 63 được nêu rõ tại khoản 4 Điều 63.
+
+Nguồn tham khảo:
+
+* Điều 63, Luật các tổ chức tín dụng 2024: quy định tỷ lệ sở hữu cổ phần của cổ đông cá nhân.",banking_knowledge_search,27.419728999957442,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.37795275590551186,0.36220472440944884,1.0,1.0,nan,05%|cá nhân|vốn điều lệ,,
+bench_sel_052,TCTD_2024,shareholding_limit,numeric_rule,easy,legal,Một cổ đông tổ chức được sở hữu tối đa bao nhiêu phần trăm vốn điều lệ của một tổ chức tín dụng?,Một cổ đông là tổ chức không được sở hữu cổ phần vượt quá 10% vốn điều lệ của một tổ chức tín dụng.,"Chào anh/chị,
+
+Một cổ đông là tổ chức không được sở hữu cổ phần vượt quá 10% vốn điều lệ của một tổ chức tín dụng.
+
+Thông tin liên quan:
+- Cổ đông và người có liên quan của cổ đông đó không được sở hữu cổ phần vượt quá 15% vốn điều lệ của một tổ chức tín dụng.
+
+Lưu ý:
+- Đáp án trên áp dụng cho cổ đông là tổ chức, không áp dụng cho cổ đông là cá nhân.
+
+Nguồn tham khảo:
+
+* Điều 63, Luật Kinh doanh tổ chức tín dụng 2024: quy định tỷ lệ sở hữu cổ phần của cổ đông là tổ chức.
+* Điều 60, Luật Kinh doanh tổ chức tín dụng 2024: quy định về các loại cổ phần, cổ đông.",banking_knowledge_search,32.56970869994257,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.3157894736842105,0.3157894736842105,1.0,1.0,nan,10%|tổ chức|vốn điều lệ,,
+bench_sel_053,TCTD_2024,shareholding_limit,numeric_rule,easy,legal,Cổ đông và người có liên quan của cổ đông đó không được sở hữu vượt quá bao nhiêu phần trăm vốn điều lệ tại một tổ chức tín dụng?,Cổ đông và người có liên quan của cổ đông đó không được sở hữu cổ phần vượt quá 15% vốn điều lệ của một tổ chức tín dụng.,"Chào anh/chị,
+
+Cổ đông và người có liên quan của cổ đông đó không được sở hữu cổ phần vượt quá 15% vốn điều lệ tại một tổ chức tín dụng.
+
+Thông tin liên quan:
+- Cổ đông lớn của một tổ chức tín dụng và người có liên quan của cổ đông đó không được sở hữu cổ phần từ 05% vốn điều lệ trở lên của một tổ chức tín dụng khác.
+
+Nguồn tham khảo:
+
+* Điều 63, Luật Các tổ chức tín dụng 2024: quy định tỷ lệ sở hữu cổ phần của cổ đông và người có liên quan.
+* Điều 137, Luật Các tổ chức tín dụng 2024: quy định giới hạn góp vốn, mua cổ phần của tổ chức tín dụng.",banking_knowledge_search,31.259028100059368,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.37662337662337664,0.37662337662337664,1.0,1.0,nan,15%|người có liên quan|vốn điều lệ,,
+bench_sel_054,TCTD_2024,licensing_time,numeric_rule,medium,legal,Thời hạn Ngân hàng Nhà nước cấp hoặc từ chối cấp Giấy phép thành lập tổ chức tín dụng là bao lâu kể từ ngày nhận đủ hồ sơ?,"Trong thời hạn 180 ngày kể từ ngày nhận đủ hồ sơ, Ngân hàng Nhà nước cấp hoặc từ chối cấp Giấy phép thành lập tổ chức tín dụng.","Chào anh/chị,
+
+Ngân hàng Nhà nước sẽ cấp hoặc từ chối cấp Giấy phép trong thời hạn 180 ngày kể từ ngày nhận đủ hồ sơ hợp lệ.
+
+Thông tin liên quan:
+- Trường hợp cấp Giấy phép thành lập và hoạt động của tổ chức tín dụng, Giấy phép thành lập chi nhánh ngân hàng nước ngoài.
+
+Lưu ý:
+- Thời hạn này chỉ áp dụng cho việc cấp Giấy phép thành lập và hoạt động của tổ chức tín dụng, Giấy phép thành lập chi nhánh ngân hàng nước ngoài, không áp dụng cho văn phòng đại diện nước ngoài.
+
+Nguồn tham khảo:
+
+* Điều 31, Luật Ngân hàng Nhà nước 2024: quy định thời hạn cấp Giấy phép.
+* Điều 34, Luật Ngân hàng Nhà nước 2024: quy định điều kiện khai trương hoạt động.
+* Điều 29, Luật Ngân hàng Nhà nước 2024: quy định điều kiện cấp Giấy phép.",banking_knowledge_search,36.09090979991015,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.3240223463687151,0.2681564245810056,1.0,1.0,nan,180 ngày|nhận đủ hồ sơ|Giấy phép,,
+bench_sel_055,TCTD_2024,opening_time,numeric_rule,medium,legal,Tổ chức tín dụng phải khai trương hoạt động trong thời hạn bao lâu kể từ ngày được cấp Giấy phép?,"Tổ chức tín dụng phải khai trương hoạt động trong thời hạn 12 tháng kể từ ngày được cấp Giấy phép, trừ trường hợp có sự kiện bất khả kháng.","Chào anh/chị,
+
+Tổ chức tín dụng phải khai trương hoạt động trong thời hạn 12 tháng kể từ ngày được cấp Giấy phép.
+
+Thông tin liên quan:
+- Điều 34 của Luật quy định tổ chức tín dụng phải khai trương hoạt động trong thời hạn 12 tháng kể từ ngày được cấp Giấy phép, trừ trường hợp có sự kiện bất khả kháng.
+
+Lưu ý:
+- Trường hợp không khai trương hoạt động trong thời hạn 12 tháng, Giấy phép đã cấp sẽ hết hiệu lực.
+
+Nguồn tham khảo:
+
+* Điều 34, Luật Kinh doanh银行业的相关法律并未直接规定具体的罚款或利率等数值，因此无需列出这些信息。根据提供的信息，组织必须在获得许可证后12个月内开业，除非有不可抗力的情况。如果未能在此期限内开业，许可证将失效。",banking_knowledge_search,33.00765749998391,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.4615384615384615,0.4615384615384615,1.0,1.0,nan,12 tháng|cấp Giấy phép|bất khả kháng,,
+bench_sel_056,TCTD_2024,governance,numeric_value,easy,legal,Ban kiểm soát của ngân hàng thương mại phải có tối thiểu bao nhiêu thành viên?,Ban kiểm soát của ngân hàng thương mại có tối thiểu 05 thành viên.,"Chào anh/chị,
+
+Ban kiểm soát của ngân hàng thương mại phải có tối thiểu 05 thành viên.
+
+Thông tin liên quan:
+Ban kiểm soát của tổ chức tín dụng khác có tối thiểu 03 thành viên. Số lượng thành viên của Ban kiểm soát do Điều lệ của tổ chức tín dụng quy định.
+
+Nguồn tham khảo:
+
+* Điều 51, Luật Các tổ chức tín dụng 2024: quy định về số lượng thành viên Ban kiểm soát của ngân hàng thương mại và tổ chức tín dụng khác.",banking_knowledge_search,23.274953999905847,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.2745098039215686,0.2745098039215686,1.0,1.0,nan,tối thiểu 05|Ban kiểm soát|ngân hàng thương mại,,
+bench_sel_057,TCTD_2024,credit_limit,numeric_rule,medium,legal,"Từ ngày 01/01/2029, tổng dư nợ cấp tín dụng đối với một khách hàng không được vượt quá bao nhiêu phần trăm vốn tự có của ngân hàng thương mại?","Từ ngày 01/01/2029, tổng dư nợ cấp tín dụng đối với một khách hàng không được vượt quá 10% vốn tự có của ngân hàng thương mại.","Chào anh/chị,
+
+Từ ngày 01/01/2029, tổng dư nợ cấp tín dụng đối với một khách hàng không được vượt quá 10% vốn tự có của ngân hàng thương mại.
+
+Thông tin liên quan:
+- Từ ngày Luật này có hiệu lực thi hành đến trước ngày 01/01/2026: 14% vốn tự có đối với một khách hàng.
+- Từ ngày 01/01/2026 đến trước ngày 01/01/2027: 13% vốn tự có đối với một khách hàng.
+- Từ ngày 01/01/2027 đến trước ngày 01/01/2028: 12% vốn tự có đối với một khách hàng.
+- Từ ngày 01/01/2028 đến trước ngày 01/01/2029: 11% vốn tự có đối với một khách hàng.
+
+Lưu ý:
+Đáp án chỉ áp dụng cho một khách hàng, không bao gồm khách hàng và người có liên quan.
+
+Nguồn tham khảo:
+* Điều 136, Luật Kinh doanh Ngân hàng 2024: quy định giới hạn cấp tín dụng đối với một khách hàng.",banking_knowledge_search,46.84981629997492,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.3005181347150259,0.3005181347150259,1.0,1.0,nan,01/01/2029|10%|vốn tự có,,
+bench_sel_058,TCTD_2024,capital_adequacy,numeric_rule,easy,legal,Tỷ lệ an toàn vốn tối thiểu mà tổ chức tín dụng phải duy trì là bao nhiêu?,Tổ chức tín dụng phải duy trì tỷ lệ an toàn vốn tối thiểu 08% hoặc tỷ lệ cao hơn theo quy định của Thống đốc Ngân hàng Nhà nước trong từng thời kỳ.,"Chào anh/chị,
+
+Tỷ lệ an toàn vốn tối thiểu mà tổ chức tín dụng phải duy trì là 08% hoặc tỷ lệ cao hơn theo quy định của Thống đốc Ngân hàng Nhà nước trong từng thời kỳ.
+
+Thông tin liên quan:
+- Tỷ lệ an toàn vốn tối thiểu này được quy định tại Điều 138 của Luật Ngân hàng Nhà nước.
+
+Lưu ý:
+- Tỷ lệ này có thể thay đổi theo quy định của Thống đốc Ngân hàng Nhà nước trong từng thời kỳ.
+
+Nguồn tham khảo:
+
+* Điều 138, Luật Ngân hàng Nhà nước: quy định tỷ lệ an toàn vốn tối thiểu.
+* Tài liệu giảng dạy tín dụng ngân hàng 2013: giải thích về vốn tự có và tỷ lệ an toàn vốn tối thiểu.",banking_knowledge_search,30.852460299967788,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.41975308641975306,0.37037037037037035,1.0,1.0,nan,08%|tỷ lệ an toàn vốn|Thống đốc,,
+bench_sel_059,TCTD_2024,investment_limit,numeric_rule,easy,legal,"Ngân hàng thương mại được dùng tối đa bao nhiêu phần trăm vốn điều lệ và quỹ dự trữ để góp vốn, mua cổ phần của doanh nghiệp hoặc tổ chức tín dụng khác?","Ngân hàng thương mại không được góp vốn, mua cổ phần vượt quá 40% vốn điều lệ và các quỹ dự trữ.","Chào anh/chị,
+
+Ngân hàng thương mại được dùng tối đa 40% vốn điều lệ và quỹ dự trữ để góp vốn, mua cổ phần của doanh nghiệp hoặc tổ chức tín dụng khác.
+
+Thông tin liên quan:
+- Ngân hàng thương mại không được vượt quá 11% vốn điều lệ của doanh nghiệp nhận vốn góp khi góp vốn, mua cổ phần vào một doanh nghiệp hoạt động trong lĩnh vực quy định tại khoản 4 Điều 111 của Luật này.
+
+Nguồn tham khảo:
+
+* Điều 137, Luật Các tổ chức tín dụng 2024: quy định giới hạn góp vốn, mua cổ phần của ngân hàng thương mại.
+* Tài liệu giảng dạy tín dụng ngân hàng 2013: giải thích về giới hạn góp vốn, mua cổ phần của tổ chức tín dụng.",banking_knowledge_search,33.10451810003724,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.2875816993464052,0.2091503267973856,1.0,1.0,nan,40%|vốn điều lệ|quỹ dự trữ,,
+bench_sel_060,TCTD_2024,people_credit_fund,yes_no_rule,easy,legal,Quỹ tín dụng nhân dân có được mở tài khoản thanh toán cho khách hàng không?,Không. Quỹ tín dụng nhân dân được cung ứng một số dịch vụ nhưng không được mở tài khoản thanh toán cho khách hàng.,"Chào anh/chị,
+
+Quỹ tín dụng nhân dân không được mở tài khoản thanh toán cho khách hàng.
+
+Thông tin liên quan:
+- Quỹ tín dụng nhân dân có thể cung ứng dịch vụ chuyển tiền, thực hiện nghiệp vụ thu hộ, chi hộ cho thành viên, khách hàng của quỹ tín dụng nhân dân đó, nhưng không được mở tài khoản thanh toán cho khách hàng.
+
+Nguồn tham khảo:
+
+* Điều 126, Luật Kinh doanh quỹ tín dụng nhân dân: quy định chi tiết về hoạt động của quỹ tín dụng nhân dân, trong đó có việc không được mở tài khoản thanh toán cho khách hàng.",banking_knowledge_search,26.86032019997947,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.3384615384615385,0.32307692307692304,1.0,1.0,nan,không được|mở tài khoản thanh toán,,
+bench_sel_061,TCTD_2024,financial_year,fact,easy,legal,Năm tài chính của tổ chức tín dụng bắt đầu và kết thúc vào ngày nào?,Năm tài chính của tổ chức tín dụng bắt đầu từ ngày 01 tháng 01 và kết thúc vào ngày 31 tháng 12 cùng năm dương lịch.,"Chào anh/chị,
+
+Năm tài chính của tổ chức tín dụng bắt đầu từ ngày 01 tháng 01 và kết thúc vào ngày 31 tháng 12 cùng năm dương lịch.
+
+Thông tin liên quan:
+- Năm tài chính đầu tiên của tổ chức tín dụng bắt đầu từ ngày được cấp Giấy phép và kết thúc vào ngày 31 tháng 12 cùng năm dương lịch.
+
+Nguồn tham khảo:
+
+* Điều 149, Luật Các tổ chức tín dụng: quy định về thời gian bắt đầu và kết thúc năm tài chính của tổ chức tín dụng.",banking_knowledge_search,62.812411900027655,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.45000000000000007,0.45000000000000007,1.0,1.0,nan,01 tháng 01|31 tháng 12|năm dương lịch,,
+bench_sel_062,Teaching_Material,bank_definition,definition,easy,banking_knowledge,Ngân hàng được định nghĩa như thế nào theo Luật các tổ chức tín dụng Việt Nam trong tài liệu giảng dạy?,Ngân hàng là loại hình tổ chức tín dụng được thực hiện toàn bộ các hoạt động ngân hàng và các hoạt động kinh doanh khác có liên quan.,"Chào anh/chị,
+
+Theo Luật các tổ chức tín dụng Việt Nam, ngân hàng được định nghĩa là loại hình tổ chức tín dụng được thực hiện toàn bộ hoạt động ngân hàng và các hoạt động kinh doanh khác có liên quan.
+
+Thông tin liên quan:
+- Tổ chức tín dụng là doanh nghiệp hoạt động kinh doanh tiền tệ, làm dịch vụ ngân hàng.
+- Nội dung kinh doanh chủ yếu của tổ chức tín dụng là nhận tiền gửi và sử dụng tiền gửi để cấp tín dụng, cung ứng các dịch vụ thanh toán.
+
+Nguồn tham khảo:
+
+* ""Định nghĩa ngân hàng thương mại"": Tài liệu giảng dạy tín dụng ngân hàng 2013, mục 1.1.1.
+* ""Định nghĩa tổ chức tín dụng"": Tài liệu giảng dạy tín dụng ngân hàng 2013, mục 1.1.1.
+* ""Luật Các tổ chức tín dụng"": Quốc hội, Luật số 32/2024/QH15, Phần mở đầu.",banking_knowledge_search,37.92746859998442,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.31868131868131866,0.3076923076923077,1.0,1.0,nan,loại hình tổ chức tín dụng|hoạt động ngân hàng,,
+bench_sel_063,Teaching_Material,commercial_bank_concept,list,medium,banking_knowledge,Bản chất của ngân hàng thương mại được thể hiện qua những khía cạnh nào?,Bản chất của ngân hàng thương mại gồm bốn khía cạnh: là một loại hình doanh nghiệp; hoạt động là hoạt động kinh doanh; là trung gian tín dụng; và là loại hình doanh nghiệp đặc biệt.,"Chào anh/chị,
+
+Bản chất của ngân hàng thương mại được thể hiện qua các khía cạnh sau:
+
+- Ngân hàng thương mại là một loại hình doanh nghiệp.
+- Hoạt động của ngân hàng thương mại là hoạt động kinh doanh.
+- Ngân hàng thương mại là một trung gian tín dụng.
+- Ngân hàng thương mại là một loại hình doanh nghiệp đặc biệt.
+
+Thông tin liên quan:
+- Ngân hàng thương mại có thể là ngân hàng quốc doanh, ngân hàng cổ phần, ngân hàng liên doanh hoặc chi nhánh ngân hàng nước ngoài (Nguồn 2).
+- Ngân hàng thương mại thực hiện các hoạt động như nhận tiền gửi, cấp tín dụng, mở tài khoản thanh toán, cung ứng dịch vụ thanh toán (Nguồn 3).
+
+Nguồn tham khảo:
+
+* ""1.1.1. Khái niệm ngân hàng thương mại"": [nội dung về bản chất của ngân hàng thương mại].
+* ""1.3.1. Dựa vào hình thức sở hữu"": [nội dung về các loại hình ngân hàng thương mại].
+* ""Điều 107. Hoạt động ngân hàng của ngân hàng thương mại"": [nội dung về các hoạt động của ngân hàng thương mại].",banking_knowledge_search,43.15488039993215,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.304932735426009,0.304932735426009,1.0,1.0,nan,loại hình doanh nghiệp|hoạt động kinh doanh|trung gian tín dụng|doanh nghiệp đặc biệt,,
+bench_sel_064,Teaching_Material,bank_functions,list,easy,banking_knowledge,Chức năng trung gian tài chính của ngân hàng thương mại bao gồm những chức năng cụ thể nào?,Chức năng trung gian tài chính gồm chức năng trung gian tín dụng và chức năng trung gian thanh toán.,"Chào anh/chị,
+
+Chức năng trung gian tài chính của ngân hàng thương mại bao gồm chức năng trung gian tín dụng và chức năng trung gian thanh toán.
+
+Thông tin liên quan:
+- Chức năng trung gian tín dụng bao gồm việc huy động và cung cấp vốn tín dụng cho nền kinh tế.
+- Chức năng trung gian thanh toán giúp ngân hàng trở thành thủ quỹ cho khách hàng, thực hiện các dịch vụ thanh toán theo yêu cầu của khách hàng.
+
+Nguồn tham khảo:
+
+* Tài liệu giảng dạy tín dụng ngân hàng 2013, mục chức năng trung gian tín dụng: [1.2.1.1. Chức năng trung gian tín dụng]
+* Tài liệu giảng dạy tín dụng ngân hàng 2013, mục chức năng trung gian thanh toán: [1.2.1.2. Chức năng trung gian thanh toán]
+* Tài liệu giảng dạy tín dụng ngân hàng 2013, mục chức năng trung gian tài chính: [1.2.1. Chức năng trung gian tài chính (trung gian tín dụng, trung gian thanh toán)]",banking_knowledge_search,43.63040879997425,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.2094240837696335,0.2094240837696335,1.0,1.0,nan,trung gian tín dụng|trung gian thanh toán,,
+bench_sel_065,Teaching_Material,financial_ratio,formula,medium,banking_knowledge,Công thức tính và ý nghĩa của hệ số ROA trong tài liệu là gì?,ROA = Lợi nhuận ròng / Tổng tài sản. Chỉ tiêu này cho biết một đồng tài sản tạo ra bao nhiêu đồng lợi nhuận và thể hiện chất lượng quản lý tài sản có.,"Chào anh/chị,
+
+Công thức tính hệ số ROA là:
+ROA (Return On Assets) = Lợi nhuận ròng/Tổng tài sản
+
+Ý nghĩa của hệ số ROA là chỉ tiêu so sánh giữa lợi nhuận (lãi ròng) với tổng tài sản có trung bình, cho thấy chất lượng của công tác quản lý tài sản có, tài sản sinh lời càng lớn thì hệ số trên sẽ càng lớn.
+
+Thông tin liên quan:
+- Lợi nhuận sử dụng trong công thức tính toán có thể là lợi nhuận trước thuế hoặc lợi nhuận ròng sau thuế, tùy theo chỉ tiêu phân tích.
+
+Nguồn tham khảo:
+
+* ""Điều 23, tài liệu giảng dạy tín dụng ngân hàng 2013"": Công thức và ý nghĩa của hệ số ROA.
+* ""Điều 4.2, tài liệu giảng dạy tín dụng ngân hàng 2013"": Ý nghĩa và cách tính hệ số ROA.",banking_knowledge_search,36.217908399994485,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.26136363636363635,0.20454545454545459,1.0,1.0,nan,ROA|Lợi nhuận ròng|Tổng tài sản,,
+bench_sel_066,Teaching_Material,financial_ratio,formula,medium,banking_knowledge,Công thức tính và ý nghĩa của hệ số ROE trong tài liệu là gì?,ROE = Lợi nhuận ròng / Vốn chủ sở hữu. Chỉ tiêu này phản ánh một đồng vốn chủ sở hữu tạo ra bao nhiêu đồng lợi nhuận và khả năng sinh lời trên vốn.,"Chào anh/chị,
+
+Công thức tính hệ số ROE (Return On Equity) là:
+\[ \text{ROE} = \frac{\text{Lợi nhuận ròng}}{\text{Vốn chủ sở hữu}} \]
+
+Ý nghĩa của hệ số ROE là chỉ tiêu này cho thấy hiệu quả hoạt động kinh doanh của ngân hàng, khả năng sinh lời trên 1 đồng vốn của ngân hàng. Hệ số càng lớn, khả năng sinh lời tài chính càng lớn.
+
+Thông tin liên quan:
+- Hệ số ROE đo lường khả năng sinh lời so với vốn chủ sở hữu bỏ ra, hay chỉ số cho biết 1 đồng vốn chủ sở hữu bỏ ra sẽ mang về bao nhiêu đồng lợi nhuận sau thuế.
+
+Nguồn tham khảo:
+
+* [Tiêu đề: 4.3. Tỷ suất lợi nhuận ròng so với vốn chủ sở hữu (ROE: Return On Equity) =]: Thông tin về công thức và ý nghĩa của hệ số ROE.
+* [Tiêu đề: 1.4.4.2. Chỉ tiêu so sánh giữa lợi nhuận thuần với vốn tự có bình quân của NH.]: Giải thích ý nghĩa của hệ số ROE.",banking_knowledge_search,70.77856429992244,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.27619047619047615,0.2285714285714286,1.0,1.0,nan,ROE|Lợi nhuận ròng|Vốn chủ sở hữu|khả năng sinh lời,,
+bench_sel_067,Teaching_Material,credit_concept,list,medium,banking_knowledge,Thế nào là cho vay?,"Cho vay là 1 hình thức cấp tín dụng, theo đó tổ chức tín dụng giao cho khách hàng 1 khoản tiền để sử dụng vào mục đích và thời hạn nhất định theo thỏa thuận với nguyên tắc có hoàn trả cả gốc và lãi.","Chào anh/chị,
+
+Cho vay là hình thức cấp tín dụng, theo đó tổ chức tín dụng giao hoặc cam kết giao cho khách hàng một khoản tiền để sử dụng vào mục đích xác định trong một thời gian nhất định theo thỏa thuận với nguyên tắc có hoàn trả cả gốc và lãi.
+
+Thông tin liên quan:
+- Có nhiều phương thức cho vay như cho vay từng lần, cho vay theo hạn mức, cho vay lưu vụ, cho vay hợp vốn, cho vay theo hạn mức cho vay dự phòng, cho vay theo hạn mức thấu chi trên tài khoản thanh toán, cho vay quay vòng và cho vay tuần hoàn.
+
+Nguồn tham khảo:
+
+* Điều 2, Thông tư 39/2016/TT-NHNN: Giải thích từ ngữ cho vay.
+* Điều 27, Thông tư 39/2016/TT-NHNN: Phương thức cho vay.",banking_knowledge_search,36.61517130001448,8,2,0.5,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.46808510638297873,0.44680851063829785,1.0,1.0,nan,cấp tín dụng|khoản tiền|hoàn trả|gốc|lãi,,
+bench_sel_068,Teaching_Material,credit_process,ordered_list,hard,banking_knowledge,Hãy nêu các lợi thế của một ngân hàng lớn so với ngân hàng nhỏ.,Lợi thế của ngân hàng lớn bao gồm: đa dạng hóa về sản phẩm và địa lý; ít phụ thuộc vào một ngành hay khu vực riêng lẻ; có lợi thế huy động vốn với chi phí thấp; và có lợi thế khi tiếp cận một thị trường mới. ,"Chào anh/chị,
+
+Các lợi thế của một ngân hàng lớn so với ngân hàng nhỏ bao gồm:
+
+- Đa dạng hóa về sản phẩm và địa lý;
+- Ít phụ thuộc vào một ngành, khu vực riêng lẻ;
+- Lợi thế huy động vốn với chi phí thấp;
+- Lợi thế khi tiếp cận một thị trường mới.
+
+Thông tin liên quan:
+- Ngân hàng nhỏ thường hoạt động tập trung vào cộng đồng doanh nghiệp nhỏ và vừa, dân cư với số tiền ký thác tương đối nhỏ.
+- Ngân hàng nhỏ thường chịu sự ảnh hưởng bởi những thay đổi kinh tế-xã hội của địa phương.
+
+Nguồn tham khảo:
+
+* [Tiêu đề: 1.4. CƠ CẤU TỔ CHỨC CỦA NHTM: Cơ cấu tổ chức của NHTMCP thông thường]: [nội dung hỗ trợ về các đặc điểm của ngân hàng lớn và nhỏ].
+* [Tiêu đề: 1.3.2. Dựa vào chiến lược kinh doanh]: [nội dung hỗ trợ về chiến lược kinh doanh của ngân hàng lớn].",banking_knowledge_search,39.856848099967465,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.43396226415094336,0.4245283018867924,1.0,1.0,nan,sản phẩm và địa lý|ít phụ thuộc|huy động vốn|thị trường mới,,
+bench_sel_069,Teaching_Material,credit_limit_definition,definition,medium,banking_knowledge,"Trong phương thức cho vay theo hạn mức tín dụng, hạn mức tín dụng được hiểu như thế nào?",Hạn mức tín dụng là mức dư nợ vay tối đa được duy trì trong một khoảng thời gian nhất định mà ngân hàng và khách hàng đã thỏa thuận trong hợp đồng tín dụng.,"Chào anh/chị,
+
+Hạn mức tín dụng được hiểu là mức dư nợ cho vay tối đa được duy trì trong một khoảng thời gian nhất định mà tổ chức tín dụng xác định và thỏa thuận với khách hàng.
+
+Thông tin liên quan:
+- Hạn mức tín dụng được xác định và thỏa thuận giữa tổ chức tín dụng và khách hàng.
+- Trong hạn mức cho vay, tổ chức tín dụng thực hiện cho vay từng lần.
+- Một năm ít nhất một lần, tổ chức tín dụng xem xét xác định lại mức dư nợ cho vay tối đa và thời gian duy trì mức dư nợ này.
+
+Nguồn tham khảo:
+
+* Điều 27, Thông tư 39/2016/TT-NHNN: Phương thức cho vay Tổ chức tín dụng thỏa thuận với khách hàng việc áp dụng các phương thức cho vay như sau.
+* Điều 2, Thông tư 39/2016/TT-NHNN: Giải thích từ ngữ Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau.",banking_knowledge_search,39.052017899928614,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.30693069306930687,0.29702970297029707,1.0,1.0,nan,mức dư nợ|duy trì|nhất định|thỏa thuận,,
+bench_sel_070,Teaching_Material,installment_loan_formula,formula,hard,banking_knowledge,"Trong cho vay trả góp, nếu tính lãi theo số dư giảm dần, công thức tính tiền lãi tổng hợp là gì?","Tiền lãi tổng hợp được xác định theo công thức I = V0 × (n + 1) / 2 × LS, trong đó V0 là nợ gốc, n là số kỳ hạn và LS là lãi suất.","Chào anh/chị,
+
+Công thức tính tiền lãi tổng hợp khi tính lãi theo số dư giảm dần là:
+\[ \text{Số tiền lãi} = \sum (\text{Số dư thực tế} \times \text{Số ngày duy trì số dư thực tế} \times \text{Lãi suất tính lãi}) \]
+
+Thông tin liên quan:
+- Công thức này được áp dụng khi tính lãi theo số dư giảm dần, tức là lãi suất được tính dựa trên số dư nợ gốc còn lại sau mỗi kỳ trả góp.
+
+Lưu ý:
+- Công thức này chỉ áp dụng cho trường hợp tính lãi theo số dư giảm dần, không áp dụng cho trường hợp tính lãi theo số dư ban đầu.
+
+Nguồn tham khảo:
+
+* [Điều 5. LÃI SUẤT, LOTTE Finance vay mua nhà/vay mua bất động sản điều kiện giao dịch]: [công thức tính lãi theo số dư thực tế, số ngày duy trì số dư thực tế và lãi suất tính lãi].
+* [Tài liệu giảng dạy tín dụng ngân hàng 2013, mục 1.810. 6. Mức cho vay tối đa của ngân hàng]: [ví dụ về cách tính lãi theo số dư giảm dần].",banking_knowledge_search,46.30459209997207,8,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.16363636363636364,0.12727272727272723,0.4,0.0,nan,I|Vo|n + i|LS|số dư giảm dần,Vo|n + i|LS,

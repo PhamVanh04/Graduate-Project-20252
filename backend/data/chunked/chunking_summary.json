@@ -1,0 +1,23 @@
+{
+  "num_docs": 10,
+  "num_chunks": 462,
+  "chunks_by_collection": {
+    "legal": 362,
+    "fee_rate": 46,
+    "product": 54
+  },
+  "chunks_by_type": {
+    "section": 14,
+    "article": 402,
+    "text": 6,
+    "table_row": 40
+  },
+  "token_min": 49,
+  "token_median": 304.0,
+  "token_max": 672,
+  "too_short_count": 0,
+  "too_long_count": 0,
+  "multi_article_suspect_count": 4,
+  "unique_chunk_id": true,
+  "table_row_inverted_count": 40
+}

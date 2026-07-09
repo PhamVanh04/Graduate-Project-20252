@@ -1,0 +1,31 @@
+{
+  "built_at": "20260611_122929",
+  "num_chunks": 570,
+  "chunks_by_collection": {
+    "banking_knowledge": 108,
+    "fee_rate": 46,
+    "legal": 362,
+    "product": 54
+  },
+  "chunks_by_type": {
+    "definition": 5,
+    "concept": 50,
+    "table": 19,
+    "formula": 34,
+    "text": 6,
+    "table_row": 40,
+    "section": 14,
+    "article": 402
+  },
+  "chroma_dir": "C:\\Users\\Admin\\OneDrive - Hanoi University of Science and Technology\\GR2\\internal banking chatbot\\data\\indexes\\chroma",
+  "chroma_collection": "banking_documents",
+  "bm25_index_path": "C:\\Users\\Admin\\OneDrive - Hanoi University of Science and Technology\\GR2\\internal banking chatbot\\data\\indexes\\bm25\\bm25_index.pkl",
+  "embedding_provider": "local",
+  "embedding_model": "BAAI/bge-m3",
+  "allowed_collections": [
+    "banking_knowledge",
+    "fee_rate",
+    "legal",
+    "product"
+  ]
+}
